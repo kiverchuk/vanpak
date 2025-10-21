@@ -1,0 +1,116 @@
+@charset "UTF-8";
+.categories-link {
+		display: block;
+		text-decoration: none;
+		color: var(--main);
+		position: relative;
+		container-type: inline-size;
+		container-name: categories-link;
+}
+.categories-link .image {
+		position: relative;
+		overflow: hidden;
+		backface-visibility: hidden;
+		aspect-ratio: 540/480;
+		border-radius: 12px;
+		background: var(--brown);
+}
+.categories-link .image img {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+}
+.categories-link .text {
+		display: flex;
+		justify-content: center;
+		padding-top: 10px;
+		font-weight: normal;
+		font-size: 12px;
+		line-height: 1.3;
+		text-align: left;
+}
+.categories-link .text > * {
+		max-width: 100%;
+}
+.categories-link .name {
+		font-weight: bold;
+		font-size: 16px;
+		margin-bottom: 5px;
+}
+@container categories-link (min-width: 320px) {
+		.categories-link .image {
+				border-radius: 24px;
+		}
+		.categories-link .text {
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				right: 0;
+				padding: 16px;
+				justify-content: flex-start;
+		}
+}
+@container categories-link (min-width: 440px) {
+		.categories-link .text {
+				padding: 24px 30px;
+				font-size: 16px;
+		}
+		.categories-link .name {
+				font-size: 24px;
+		}
+}
+@media only screen and (min-width: 640px) {
+		.categories-slider .swiper {
+				width: auto !important;
+				margin-left: -15px !important;
+				margin-right: -15px !important;
+		}
+		.categories-slider .swiper-slide {
+				padding: 0 15px;
+				width: 25%;
+				min-width: 250px;
+				max-width: 570px;
+		}
+		.categories-slider:has(.swiper-slide:nth-child(5)) .swiper-slide {
+				width: 23%;
+		}
+}
+@media only screen and (min-width: 640px) {}
+@media only screen and (max-width: 639px) {
+		.categories-slider .slider-arrow {
+				display: none;
+		}
+		.categories-slider .swiper-wrapper {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 30px 16px;
+		}
+}
+.categories-grid, .categories-grid > li {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+}
+.categories-grid > li:before {
+		display: none;
+}
+.categories-grid {
+		display: grid;
+		gap: 30px 16px;
+		grid-template-columns: repeat(2, 1fr);
+}
+@media only screen and (min-width: 640px) {
+		.categories-grid {
+				gap: 30px;
+				grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+		}
+}
+@media only screen and (min-width: 1180px) {
+		.categories-grid {
+				grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+		}
+}

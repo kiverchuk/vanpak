@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <title>Ленты и упаковка для автозапчастей – надежная защита вашего товара</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://vanpak.ru"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Каталог"
+      }]
+    }
+    </script>
+    <!--social start-->
+
+    <!--Google-->
+    <meta itemprop="name" content="Ванпак имя страницы"/>
+    <meta itemprop="description" content="Описание страницы"/>
+    <meta itemprop="image" content="img/logo.png"/>
+    <!--Twitter-->
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content="Ванпак имя страницы">
+    <meta name="twitter:description" content="Описание страницы"/>
+    <meta name="twitter:image:src" content="img/logo.png"/>
+    <!--Facebook-->
+    <meta property="og:site_name" name="og:site_name" content="Ленты и упаковка для автозапчастей – надежная защита вашего товара"/>
+    <meta property="og:description" name="og:description" content="Упаковочные ленты и материалы для автозапчастей. Прочные и надежные решения для сохранности ваших товаров. Закажите ленты для упаковки автозапчастей у нас!"/>
+    <meta property="og:image" name="og:image" content="img/logo.png"/>
+    <meta property="og:title" name="og:title" content="Ленты и упаковка для автозапчастей – надежная защита вашего товара"/>
+    <meta property="og:type" name="og:type" content="website"/>
+    <meta property="og:url" name="og:url" content="PLACE_SITE_URL_HERE"/>
+
+    <!--social end-->
+    <link href="../../css/style-old.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet-small.css" rel="stylesheet" type="text/css">
+    <link href="../../css/mobile.css" rel="stylesheet" type="text/css">
+    <?php include ('../../templates/favicon.php'); ?>
+    </head>
+	<style>
+	.header {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 0;
+}
+	.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    padding: 90px 0 80px 0;
+    position: relative;
+}
+
+.nav-menu .link {
+    text-decoration: none !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
+    height: 76px;
+    font: 500 18px / 26px var(--font-family-title);
+    text-transform: uppercase;
+    color: var(--grey);
+    padding: 0 20px;
+    overflow: hidden;
+    -webkit-transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#desc{
+	display:flex;
+}
+#desc .wp-block-column{
+	flex:0 0 50%;
+}
+@media only screen and (max-width: 767px){
+.contact-us {
+    line-height: inherit;
+    padding-bottom: 80px;
+}
+
+
+#desc {
+    display: flex;
+    flex-direction: column;
+}
+#desc .wp-block-column {
+    flex: 0 0 100%;
+}
+
+
+#desc .wp-block-column {
+    flex: 0 0 100%;
+    margin-top: 30px;
+}
+
+
+
+
+
+}
+
+
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+   
+    display: flex;
+}
+
+#desc {
+    display:block;
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.fd{
+	
+	    /* width: calc(50% - 10px); */
+    background: rgb(3 107 184 / 6%);
+    padding: 45px 30px 61px 30px;
+    font-size: 16px;
+    line-height: 24px;
+	
+	
+}
+
+@media only screen and (max-width: 767px){
+#desc {
+  
+    flex: 0 0 100%;
+}
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    display: flex;
+    flex-direction: column;
+}
+}
+
+
+.wp-block-image img {
+    box-sizing: border-box;
+    height: auto;
+    max-width: 100%;
+    vertical-align: bottom;
+}
+.wp-block-image .alignright {
+    float: right;
+    margin: 0.5em 0 0.5em 1em;
+}
+
+	</style>
+ <header class="header">
+<?php include "../../templates/top-txt-baner.php"; ?>
+<?php include "../../templates/head-main.php"; ?>
+<?php include "../../templates/head-menu.php"; ?>
+		</header>
+<body data-rsssl=1 class="product-one-template-default single single-product-one postid-102 translatepress-ru_RU">
+
+
+<div class="mainwrap">
+	
+		<!-- end .header-->
+	
+	
+	
+	
+	
+	
+	<main class="content">
+<article>
+<div class="top-title" style="background-image: url(../../img/temp/ship-auto-parts-hero.jpg)">
+	<div class="container">
+		<div class="max">
+			<h1>Лента для упаковки автозапчастей – защита и сохранность</h1>
+			<div class="max-in" style="max-width: 778px">Безопасно транспортируйте автозапчасти и промышленные детали. Транспортировка автомобильных запчастей и промышленных деталей может быть сложной задачей из-за больших, тяжелых и громоздких форм и размеров. Используйте правильные материалы для запечатывания коробок, чтобы обеспечить успешное выполнение заказа.</div>
+		</div>
+	</div>
+</div>
+<div class="content-section">
+	<div class="container">
+			
+<h2>Упаковка и транспортировка автозапчастей и промышленных деталей</h2>
+
+
+<p>Все чаще автомобильные комплектующие и промышленные детали продаются и покупаются через интернет. Логично, что продавец задумывается о качественной упаковке для автозапчастей, которая гарантирует целостность товара в процессе транспортировки. Здесь поможет наша водоактивируемая крафт-лента – уникальный упаковочный материал, обеспечивающий сохранность автомобильных запчастей во время доставки и <a href="/zashhita-vashih-tovarov-ot-vozdejstviya-pogody/">защиту упаковки от природных воздействий</a>.</p>
+<p><b>Что это такое?</b></p>
+<p>Водоактивируемый скотч – универсальная упаковка для промышленных деталей, которая подходит для автозапчастей и комплектующих для различной спецтехники. Она выполнена в виде ленты и предназначена для надежного запечатывания коробок с товаром. Предотвращает повреждения в процессе транспортировки, сводит к нолю вероятность несанкционированного доступа и кражи, профессионально смотрится, способствует формированию положительного имиджа. Может изготавливаться по индивидуальному заказу с нанесением названия и логотипа компании-продавца, повышает узнаваемость бренда. </p>
+<p><b>Преимущества такой упаковки:</b></p>
+<ul>
+<li>Экологичность. Выпускается из биоразлагаемых материалов, не наносит вреда природе и здоровью людей.</li>
+<li>Прочность. Надежно запечатывает коробки с промышленными деталями и автозапчастями, предотвращает вскрытие.</li>
+<li>Безопасность, удобство эксплуатации. Наносится с помощью диспенсера одним движением, не требует усилий со стороны персонала, позволяет паковать товар быстро и эффективно.</li>
+<li>Экономный расход. Чтобы запаковать коробку, достаточно одной ленты, тогда как более дешевые материалы приходится наносить в несколько слоев.</li>
+Общие требования к упаковке запасных частей для автомобилей и другой техники
+Перевозить детали и комплектующие необходимо в качественной упаковке, соответствующей таким требованиям:
+<li>Защита краев, углов и выступающих элементов. </li>
+<li>Исключение доступа к грузу и риска кражи.</li>
+<li>Предотвращение механических повреждений и негативного воздействия окружающей среды.</li>
+<li>Соответствие упаковочных материалов специфике товара. Они должны выдерживать вес груза, сохранять целостность коробки в любой ситуации.</li>
+</ul>
+<p>Чтобы соблюсти перечисленные выше правила, рекомендуем заказать водоактивируемую ленту в компании One Pack. Мы занимаемся изготовлением и оптовой продажей брендированной упаковки, которая полностью соответствует строгим мировым стандартам и идеально подходит для защиты автозапчастей. Опытные менеджеры предоставят детальную консультацию, помогут определиться с выбором, примут заказ, обеспечат его оперативное выполнение и доставку в любую точку страны. Для постоянных клиентов действуют выгодные акции и скидки, что поспособствует развитию вашего бизнеса.</p>
+
+
+
+<div style="height:33px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+
+
+<?php include ('../../templates/contact-form.php'); ?>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+</div>
+</article>	
+				</main>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	</div><!-- main.content -->
+   
+<?php include ('../../templates/footer.php'); ?>
+				
+				

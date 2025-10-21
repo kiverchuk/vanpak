@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteBase   /products/electric_tape_dispensers/
+RewriteRule (.*) index.php?staff=$1

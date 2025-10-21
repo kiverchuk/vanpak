@@ -1,0 +1,53 @@
+@charset "UTF-8";
+.filter-types, .filter-types li {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+}
+.filter-types li:before {
+		display: none;
+}
+.filter-types {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin: 0 0 30px 0;
+}
+.filter-types > * {
+		flex: 0 0 auto;
+		max-width: 100%;
+}
+.filter-types:not(.open) > *:not(:nth-child(-n + 14)):not(.more) {
+		display: none;
+}
+.filter-types label {
+		position: relative;
+}
+.filter-types label input {
+		position: absolute;
+		transform: scale(0);
+		opacity: 0;
+}
+.filter-types .btn {
+		height: 40px;
+		border-radius: 25px;
+		padding: 0 15px;
+}
+.filter-types:not(.has-more) .more {
+		display: none;
+}
+.filter-types:not(.open) .more .to-close, .filter-types.open .more .to-open {
+		display: none;
+}
+@media only screen and (min-width: 1180px) {
+		.filter-types {
+				gap: 12px;
+				margin-top: -20px;
+		}
+		.filter-types .btn {
+				height: 50px;
+				padding: 0 20px;
+				font-size: 16px;
+		}
+}

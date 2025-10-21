@@ -1,0 +1,1 @@
+<html><head><meta http-equiv="refresh" content="0; url=https://dev.vanpak.ru/products/electric_tape_dispensers/555EFACM"></head></html>

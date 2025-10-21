@@ -1,0 +1,789 @@
+
+Array
+(
+    [provider] => cdek
+    [postalCode] => 
+    [orderId] => tst10022
+    [DispatchNumber] => 
+    [PostageType] => 10001
+    [GettingType] => 102
+    [Sum] => 0
+    [width] => 0
+    [height] => 0
+    [depth] => 0
+    [senderCity] => Санкт-Петербург
+    [reciverCity] => Томск
+    [fio] => Василий
+    [orgname] => ООО Валенки
+    [phone] => 79234349995
+    [email] => demo@mail.rus.
+    [tariffId] => 139
+    [additionalCost] => 0
+    [comments] => Комментарий к заказу
+    [street] => Киевская
+    [house] => 93
+    [room] => 1
+    [PvzCode] => TOM10
+    [delivery_price] => 300
+    [price] => 130.6
+    [weight] => 1000
+    [inn] => 7708503727
+    [kpp] => 770801001
+    [r_s] => 30101810400110000225
+    [bank] => Банк Москвы
+    [kor_s] => 30101810400000000225
+    [bik] => 044525225
+    [Call] => Array
+        (
+            [Date] => 2025-06-01T16:06:19
+            [TimeBeg] => 00:00:00
+            [TimeEnd] => 23:59:59
+            [SendCityCode] => Санкт-Петербург
+            [SendPhone] => 79234349995
+            [SenderName] => Михаил
+            [Comment] => Комментарий для курьера
+            [Address] => Array
+                (
+                    [Street] => Улица
+                    [House] => дом
+                    [Flat] => кв
+                )
+
+        )
+
+    [ITEMS] => Array
+        (
+            [0] => Array
+                (
+                    [sku] => ABC001
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 1000
+                    [count] => 1
+                    [price] => 100
+                    [comment] => Транзистор ABC001 биполярный
+                )
+
+            [1] => Array
+                (
+                    [sku] => SW1254
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 2000
+                    [count] => 2
+                    [price] => 15.3
+                    [comment] => Реле индукционное высоковольтное
+                )
+
+        )
+
+)
+
+
+
+XML REQUEST
+
+<?xml version="1.0" encoding="UTF-8"?>
+            <DeliveryRequest 
+                    Number="tst10022" 
+                    Date="2025-06-05T16:06:19" 
+                    Account="pisCYfUVBqq9G31v2KA6guYe6VWc81AS" 
+                    Secure="bcbc1f6847307d62a7dc71f1af746067" 
+                    OrderCount="1">
+                <Order 
+                        Number="tst10022" 
+                        SendCityCode="137" RecCityCode="" RecCityName="" RecCityPostCode="" RecipientName="Василий" 
+                        Phone="79234349995" 
+                        TariffTypeCode="139" 
+                        DeliveryRecipientCost="0" 
+                        Comment="Комментарий к заказу"
+                        SellerName="TMElectronics">
+                    <Address Street="Киевская" House="93" Flat="1" PvzCode="TOM10"/>
+                    <Package Number="tst10022" BarCode="tst10022" Weight="3000">
+                    <CallCourier>
+                    <Call 
+                Date="2025-06-01T16:06:19"
+                TimeBeg="00:00:00"
+                TimeEnd="23:59:59"
+                SendCityCode=""
+                SendPhone="79234349995"
+                Comment="Комментарий для курьера"
+                SenderName="Михаил"
+                ><SendAddress 
+                Street="Улица"
+                House="дом"
+                Flat="кв"
+                />
+                </Call>
+                    
+                </CallCourier><Item WareKey="ABC001" Cost="0" Payment="0" Weight="1000" Amount="1" Comment="Транзистор ABC001 биполярный" />
+<Item WareKey="SW1254" Cost="0" Payment="0" Weight="2000" Amount="2" Comment="Реле индукционное высоковольтное" />
+</Package>
+                </Order>
+        </DeliveryRequest>
+
+
+
+
+
+RESPONSE
+
+SimpleXMLElement Object
+(
+    [Order] => Array
+        (
+            [0] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Number] => tst10022
+                            [DispatchNumber] => 10124835428
+                        )
+
+                )
+
+            [1] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Msg] => Добавлено заказов 1
+                        )
+
+                )
+
+        )
+
+)
+
+
+Array
+(
+    [provider] => cdek
+    [postalCode] => 
+    [orderId] => tst10022
+    [DispatchNumber] => 
+    [PostageType] => 10001
+    [GettingType] => 102
+    [Sum] => 0
+    [width] => 0
+    [height] => 0
+    [depth] => 0
+    [senderCity] => Санкт-Петербург
+    [reciverCity] => Томск
+    [fio] => Василий
+    [orgname] => ООО Валенки
+    [phone] => 79234349995
+    [email] => demo@mail.rus.
+    [tariffId] => 139
+    [additionalCost] => 0
+    [comments] => Комментарий к заказу
+    [street] => Киевская
+    [house] => 93
+    [room] => 1
+    [PvzCode] => TOM10
+    [delivery_price] => 300
+    [price] => 130.6
+    [weight] => 1000
+    [inn] => 7708503727
+    [kpp] => 770801001
+    [r_s] => 30101810400110000225
+    [bank] => Банк Москвы
+    [kor_s] => 30101810400000000225
+    [bik] => 044525225
+    [Call] => Array
+        (
+            [Date] => 2025-06-01T16:06:26
+            [TimeBeg] => 00:00:00
+            [TimeEnd] => 23:59:59
+            [SendCityCode] => Санкт-Петербург
+            [SendPhone] => 79234349995
+            [SenderName] => Михаил
+            [Comment] => Комментарий для курьера
+            [Address] => Array
+                (
+                    [Street] => Улица
+                    [House] => дом
+                    [Flat] => кв
+                )
+
+        )
+
+    [ITEMS] => Array
+        (
+            [0] => Array
+                (
+                    [sku] => ABC001
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 1000
+                    [count] => 1
+                    [price] => 100
+                    [comment] => Транзистор ABC001 биполярный
+                )
+
+            [1] => Array
+                (
+                    [sku] => SW1254
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 2000
+                    [count] => 2
+                    [price] => 15.3
+                    [comment] => Реле индукционное высоковольтное
+                )
+
+        )
+
+)
+
+
+
+XML REQUEST
+
+<?xml version="1.0" encoding="UTF-8"?>
+            <DeliveryRequest 
+                    Number="tst10022" 
+                    Date="2025-06-05T16:06:26" 
+                    Account="pisCYfUVBqq9G31v2KA6guYe6VWc81AS" 
+                    Secure="e83fa0dda1c63cc63dfc5cecee516378" 
+                    OrderCount="1">
+                <Order 
+                        Number="tst10022" 
+                        SendCityCode="137" RecCityCode="" RecCityName="" RecCityPostCode="" RecipientName="Василий" 
+                        Phone="79234349995" 
+                        TariffTypeCode="139" 
+                        DeliveryRecipientCost="0" 
+                        Comment="Комментарий к заказу"
+                        SellerName="TMElectronics">
+                    <Address Street="Киевская" House="93" Flat="1" PvzCode="TOM10"/>
+                    <Package Number="tst10022" BarCode="tst10022" Weight="3000">
+                    <CallCourier>
+                    <Call 
+                Date="2025-06-01T16:06:26"
+                TimeBeg="00:00:00"
+                TimeEnd="23:59:59"
+                SendCityCode=""
+                SendPhone="79234349995"
+                Comment="Комментарий для курьера"
+                SenderName="Михаил"
+                ><SendAddress 
+                Street="Улица"
+                House="дом"
+                Flat="кв"
+                />
+                </Call>
+                    
+                </CallCourier><Item WareKey="ABC001" Cost="0" Payment="0" Weight="1000" Amount="1" Comment="Транзистор ABC001 биполярный" />
+<Item WareKey="SW1254" Cost="0" Payment="0" Weight="2000" Amount="2" Comment="Реле индукционное высоковольтное" />
+</Package>
+                </Order>
+        </DeliveryRequest>
+
+
+
+
+
+RESPONSE
+
+SimpleXMLElement Object
+(
+    [Order] => Array
+        (
+            [0] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Number] => tst10022
+                            [Msg] => Введенный номер отправления ИМ не уникальный. Введите уникальный номер.
+                            [ErrorCode] => ERR_ORDER_DOUBLE_EXISTS
+                        )
+
+                )
+
+            [1] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Msg] => Добавлено заказов 0
+                        )
+
+                )
+
+        )
+
+)
+
+
+Array
+(
+    [provider] => cdek
+    [postalCode] => 
+    [orderId] => tst10022
+    [DispatchNumber] => 
+    [PostageType] => 10001
+    [GettingType] => 102
+    [Sum] => 0
+    [width] => 0
+    [height] => 0
+    [depth] => 0
+    [senderCity] => Санкт-Петербург
+    [reciverCity] => Томск
+    [fio] => Василий
+    [orgname] => ООО Валенки
+    [phone] => 79234349995
+    [email] => demo@mail.rus.
+    [tariffId] => 139
+    [additionalCost] => 0
+    [comments] => Комментарий к заказу
+    [street] => Киевская
+    [house] => 93
+    [room] => 1
+    [PvzCode] => TOM10
+    [delivery_price] => 300
+    [price] => 130.6
+    [weight] => 1000
+    [inn] => 7708503727
+    [kpp] => 770801001
+    [r_s] => 30101810400110000225
+    [bank] => Банк Москвы
+    [kor_s] => 30101810400000000225
+    [bik] => 044525225
+    [Call] => Array
+        (
+            [Date] => 2025-06-01T16:07:17
+            [TimeBeg] => 00:00:00
+            [TimeEnd] => 23:59:59
+            [SendCityCode] => Санкт-Петербург
+            [SendPhone] => 79234349995
+            [SenderName] => Михаил
+            [Comment] => Комментарий для курьера
+            [Address] => Array
+                (
+                    [Street] => Улица
+                    [House] => дом
+                    [Flat] => кв
+                )
+
+        )
+
+    [ITEMS] => Array
+        (
+            [0] => Array
+                (
+                    [sku] => ABC001
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 1000
+                    [count] => 1
+                    [price] => 100
+                    [comment] => Транзистор ABC001 биполярный
+                )
+
+            [1] => Array
+                (
+                    [sku] => SW1254
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 2000
+                    [count] => 2
+                    [price] => 15.3
+                    [comment] => Реле индукционное высоковольтное
+                )
+
+        )
+
+)
+
+
+
+XML REQUEST
+
+<?xml version="1.0" encoding="UTF-8"?>
+            <DeliveryRequest 
+                    Number="tst10022" 
+                    Date="2025-06-05T16:07:17" 
+                    Account="pisCYfUVBqq9G31v2KA6guYe6VWc81AS" 
+                    Secure="e8d68fa21c81cd5d5b3aeb21e8f20209" 
+                    OrderCount="1">
+                <Order 
+                        Number="tst10022" 
+                        SendCityCode="137" RecCityCode="" RecCityName="" RecCityPostCode="" RecipientName="Василий" 
+                        Phone="79234349995" 
+                        TariffTypeCode="139" 
+                        DeliveryRecipientCost="0" 
+                        Comment="Комментарий к заказу"
+                        SellerName="TMElectronics">
+                    <Address Street="Киевская" House="93" Flat="1" PvzCode="TOM10"/>
+                    <Package Number="tst10022" BarCode="tst10022" Weight="3000">
+                    <CallCourier>
+                    <Call 
+                Date="2025-06-01T16:07:17"
+                TimeBeg="00:00:00"
+                TimeEnd="23:59:59"
+                SendCityCode=""
+                SendPhone="79234349995"
+                Comment="Комментарий для курьера"
+                SenderName="Михаил"
+                ><SendAddress 
+                Street="Улица"
+                House="дом"
+                Flat="кв"
+                />
+                </Call>
+                    
+                </CallCourier><Item WareKey="ABC001" Cost="0" Payment="0" Weight="1000" Amount="1" Comment="Транзистор ABC001 биполярный" />
+<Item WareKey="SW1254" Cost="0" Payment="0" Weight="2000" Amount="2" Comment="Реле индукционное высоковольтное" />
+</Package>
+                </Order>
+        </DeliveryRequest>
+
+
+
+
+
+RESPONSE
+
+SimpleXMLElement Object
+(
+    [Order] => Array
+        (
+            [0] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Number] => tst10022
+                            [Msg] => Введенный номер отправления ИМ не уникальный. Введите уникальный номер.
+                            [ErrorCode] => ERR_ORDER_DOUBLE_EXISTS
+                        )
+
+                )
+
+            [1] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Msg] => Добавлено заказов 0
+                        )
+
+                )
+
+        )
+
+)
+
+
+Array
+(
+    [provider] => cdek
+    [postalCode] => 
+    [orderId] => tst10022
+    [DispatchNumber] => 
+    [PostageType] => 10001
+    [GettingType] => 102
+    [Sum] => 0
+    [width] => 0
+    [height] => 0
+    [depth] => 0
+    [senderCity] => Санкт-Петербург
+    [reciverCity] => Томск
+    [fio] => Василий
+    [orgname] => ООО Валенки
+    [phone] => 79234349995
+    [email] => demo@mail.rus.
+    [tariffId] => 139
+    [additionalCost] => 0
+    [comments] => Комментарий к заказу
+    [street] => Киевская
+    [house] => 93
+    [room] => 1
+    [PvzCode] => TOM10
+    [delivery_price] => 300
+    [price] => 130.6
+    [weight] => 1000
+    [inn] => 7708503727
+    [kpp] => 770801001
+    [r_s] => 30101810400110000225
+    [bank] => Банк Москвы
+    [kor_s] => 30101810400000000225
+    [bik] => 044525225
+    [Call] => Array
+        (
+            [Date] => 2025-06-01T16:07:26
+            [TimeBeg] => 00:00:00
+            [TimeEnd] => 23:59:59
+            [SendCityCode] => Санкт-Петербург
+            [SendPhone] => 79234349995
+            [SenderName] => Михаил
+            [Comment] => Комментарий для курьера
+            [Address] => Array
+                (
+                    [Street] => Улица
+                    [House] => дом
+                    [Flat] => кв
+                )
+
+        )
+
+    [ITEMS] => Array
+        (
+            [0] => Array
+                (
+                    [sku] => ABC001
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 1000
+                    [count] => 1
+                    [price] => 100
+                    [comment] => Транзистор ABC001 биполярный
+                )
+
+            [1] => Array
+                (
+                    [sku] => SW1254
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 2000
+                    [count] => 2
+                    [price] => 15.3
+                    [comment] => Реле индукционное высоковольтное
+                )
+
+        )
+
+)
+
+
+
+XML REQUEST
+
+<?xml version="1.0" encoding="UTF-8"?>
+            <DeliveryRequest 
+                    Number="tst10022" 
+                    Date="2025-06-05T16:07:26" 
+                    Account="pisCYfUVBqq9G31v2KA6guYe6VWc81AS" 
+                    Secure="b85792f65834beffec804a491a200b39" 
+                    OrderCount="1">
+                <Order 
+                        Number="tst10022" 
+                        SendCityCode="137" RecCityCode="" RecCityName="" RecCityPostCode="" RecipientName="Василий" 
+                        Phone="79234349995" 
+                        TariffTypeCode="139" 
+                        DeliveryRecipientCost="0" 
+                        Comment="Комментарий к заказу"
+                        SellerName="TMElectronics">
+                    <Address Street="Киевская" House="93" Flat="1" PvzCode="TOM10"/>
+                    <Package Number="tst10022" BarCode="tst10022" Weight="3000">
+                    <CallCourier>
+                    <Call 
+                Date="2025-06-01T16:07:26"
+                TimeBeg="00:00:00"
+                TimeEnd="23:59:59"
+                SendCityCode=""
+                SendPhone="79234349995"
+                Comment="Комментарий для курьера"
+                SenderName="Михаил"
+                ><SendAddress 
+                Street="Улица"
+                House="дом"
+                Flat="кв"
+                />
+                </Call>
+                    
+                </CallCourier><Item WareKey="ABC001" Cost="0" Payment="0" Weight="1000" Amount="1" Comment="Транзистор ABC001 биполярный" />
+<Item WareKey="SW1254" Cost="0" Payment="0" Weight="2000" Amount="2" Comment="Реле индукционное высоковольтное" />
+</Package>
+                </Order>
+        </DeliveryRequest>
+
+
+
+
+
+RESPONSE
+
+SimpleXMLElement Object
+(
+    [Order] => Array
+        (
+            [0] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Number] => tst10022
+                            [Msg] => Введенный номер отправления ИМ не уникальный. Введите уникальный номер.
+                            [ErrorCode] => ERR_ORDER_DOUBLE_EXISTS
+                        )
+
+                )
+
+            [1] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Msg] => Добавлено заказов 0
+                        )
+
+                )
+
+        )
+
+)
+
+
+Array
+(
+    [provider] => cdek
+    [postalCode] => 
+    [orderId] => tst10022
+    [DispatchNumber] => 
+    [PostageType] => 10001
+    [GettingType] => 102
+    [Sum] => 0
+    [width] => 0
+    [height] => 0
+    [depth] => 0
+    [senderCity] => Санкт-Петербург
+    [reciverCity] => Томск
+    [fio] => Василий
+    [orgname] => ООО Валенки
+    [phone] => 79234349995
+    [email] => demo@mail.rus.
+    [tariffId] => 139
+    [additionalCost] => 0
+    [comments] => Комментарий к заказу
+    [street] => Киевская
+    [house] => 93
+    [room] => 1
+    [PvzCode] => TOM10
+    [delivery_price] => 300
+    [price] => 130.6
+    [weight] => 1000
+    [inn] => 7708503727
+    [kpp] => 770801001
+    [r_s] => 30101810400110000225
+    [bank] => Банк Москвы
+    [kor_s] => 30101810400000000225
+    [bik] => 044525225
+    [Call] => Array
+        (
+            [Date] => 2025-06-01T16:07:51
+            [TimeBeg] => 00:00:00
+            [TimeEnd] => 23:59:59
+            [SendCityCode] => Санкт-Петербург
+            [SendPhone] => 79234349995
+            [SenderName] => Михаил
+            [Comment] => Комментарий для курьера
+            [Address] => Array
+                (
+                    [Street] => Улица
+                    [House] => дом
+                    [Flat] => кв
+                )
+
+        )
+
+    [ITEMS] => Array
+        (
+            [0] => Array
+                (
+                    [sku] => ABC001
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 1000
+                    [count] => 1
+                    [price] => 100
+                    [comment] => Транзистор ABC001 биполярный
+                )
+
+            [1] => Array
+                (
+                    [sku] => SW1254
+                    [cost] => 0
+                    [postPayment] => 0
+                    [weight] => 2000
+                    [count] => 2
+                    [price] => 15.3
+                    [comment] => Реле индукционное высоковольтное
+                )
+
+        )
+
+)
+
+
+
+XML REQUEST
+
+<?xml version="1.0" encoding="UTF-8"?>
+            <DeliveryRequest 
+                    Number="tst10022" 
+                    Date="2025-06-05T16:07:51" 
+                    Account="pisCYfUVBqq9G31v2KA6guYe6VWc81AS" 
+                    Secure="25bc86aa46f2033d9f5fab33d0044f02" 
+                    OrderCount="1">
+                <Order 
+                        Number="tst10022" 
+                        SendCityCode="137" RecCityCode="" RecCityName="" RecCityPostCode="" RecipientName="Василий" 
+                        Phone="79234349995" 
+                        TariffTypeCode="139" 
+                        DeliveryRecipientCost="0" 
+                        Comment="Комментарий к заказу"
+                        SellerName="TMElectronics">
+                    <Address Street="Киевская" House="93" Flat="1" PvzCode="TOM10"/>
+                    <Package Number="tst10022" BarCode="tst10022" Weight="3000">
+                    <CallCourier>
+                    <Call 
+                Date="2025-06-01T16:07:51"
+                TimeBeg="00:00:00"
+                TimeEnd="23:59:59"
+                SendCityCode=""
+                SendPhone="79234349995"
+                Comment="Комментарий для курьера"
+                SenderName="Михаил"
+                ><SendAddress 
+                Street="Улица"
+                House="дом"
+                Flat="кв"
+                />
+                </Call>
+                    
+                </CallCourier><Item WareKey="ABC001" Cost="0" Payment="0" Weight="1000" Amount="1" Comment="Транзистор ABC001 биполярный" />
+<Item WareKey="SW1254" Cost="0" Payment="0" Weight="2000" Amount="2" Comment="Реле индукционное высоковольтное" />
+</Package>
+                </Order>
+        </DeliveryRequest>
+
+
+
+
+
+RESPONSE
+
+SimpleXMLElement Object
+(
+    [Order] => Array
+        (
+            [0] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Number] => tst10022
+                            [Msg] => Введенный номер отправления ИМ не уникальный. Введите уникальный номер.
+                            [ErrorCode] => ERR_ORDER_DOUBLE_EXISTS
+                        )
+
+                )
+
+            [1] => SimpleXMLElement Object
+                (
+                    [@attributes] => Array
+                        (
+                            [Msg] => Добавлено заказов 0
+                        )
+
+                )
+
+        )
+
+)
+

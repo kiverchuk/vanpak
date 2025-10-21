@@ -1,0 +1,583 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  margin: 0 auto;
+  background: #f5f5f5;
+  color: #555;
+
+  /* make reference to the Yanone Kaffeesatz font */
+  font-family: 'Yanone Kaffeesatz', arial, sans-serif;
+}
+
+h1 {
+  color: #555;
+  margin: 0 0 20px 0;
+}
+
+label {
+  font-size: 20px;
+  color: #666;
+}
+
+form.main {
+  float: left;
+  border: 1px solid #ddd;
+  padding: 30px 40px 20px 40px;
+  background: #fff;
+
+  /* -- CSS3 - define rounded corners for the form -- */
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  border-radius: 10px;
+
+  /* -- CSS3 - create a background graident -- */
+  background: -webkit-gradient(linear, 0% 0%, 0% 40%, from(#eee), to(#ffffff));
+  background: -moz-linear-gradient(0% 40% 90deg, #fff, #eee);
+
+  /* -- CSS3 - add a drop shadow -- */
+  -webkit-box-shadow: 0px 0 50px #ccc;
+  -moz-box-shadow: 0px 0 50px #ccc;
+  box-shadow: 0px 0 50px #ccc;
+}
+
+fieldset {
+  border: none;
+}
+
+#user-details {
+  float: left;
+}
+
+input[type='text'],
+input[type='number'],
+textarea {
+  padding: 8px;
+  margin: 4px 0 20px 0;
+  background: #fff;
+
+  font-size: 14px;
+  color: #555;
+  border: 1px #ddd solid;
+
+  /* -- CSS3 Shadow - create a shadow around each input element -- */
+  -webkit-box-shadow: 0px 0px 4px #aaa;
+  -moz-box-shadow: 0px 0px 4px #aaa;
+  box-shadow: 0px 0px 4px #aaa;
+
+  /* -- CSS3 Transition - define what the transition will be applied to (i.e. the background) -- */
+  -webkit-transition: background 0.3s linear;
+}
+
+textarea {
+  width: 990px;
+  height: 175px;
+}
+
+input:hover,
+textarea:hover {
+  background: #eee;
+}
+
+input.submit {
+  width: 150px;
+  color: #eee;
+  text-transform: uppercase;
+  margin-top: 10px;
+  background-color: #18a5cc;
+  border: none;
+
+  /* -- CSS3 Transition - define which property to animate (i.e. the shadow)  -- */
+  -webkit-transition: -webkit-box-shadow 0.3s linear;
+
+  /* -- CSS3 - Rounded Corners -- */
+  -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+
+  /* -- CSS3 Shadow - create a shadow around each input element -- */
+  background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#18a5cc), to(#0a85a8));
+  background: -moz-linear-gradient(25% 75% 90deg, #0a85a8, #18a5cc);
+}
+
+input.submit:hover {
+  -webkit-box-shadow: 0px 0px 20px #555;
+  -moz-box-shadow: 0px 0px 20px #aaa;
+  box-shadow: 0px 0px 20px #555;
+  cursor: pointer;
+}
+
+/*Do not forget to describe the styles for:focus!*/
+:focus {
+  outline: 0;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+/*For tables still need to write 'cellspacing="0"' in code*/
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+caption,
+th,
+td {
+  text-align: left;
+  font-weight: normal;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+}
+blockquote,
+q {
+  quotes: '' '';
+}
+/*End NULL*/
+
+body {
+  font-family: Tahoma, Verdana, Arial, 'Sans Serif';
+}
+
+.simple-little-table {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666;
+  font-size: 12px;
+  text-shadow: 1px 1px 0px #fff;
+  background: #eaebec;
+  margin: 20px;
+  border: #ccc 1px solid;
+  border-collapse: separate;
+
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+
+  -moz-box-shadow: 0 1px 2px #d1d1d1;
+  -webkit-box-shadow: 0 1px 2px #d1d1d1;
+  box-shadow: 0 1px 2px #d1d1d1;
+}
+
+.simple-little-table th {
+  font-weight: bold;
+  padding: 21px 25px 22px 25px;
+  border-top: 1px solid #fafafa;
+  border-bottom: 1px solid #e0e0e0;
+
+  background: #ededed;
+  background: -webkit-gradient(linear, left top, left bottom, from(#ededed), to(#ebebeb));
+  background: -moz-linear-gradient(top, #ededed, #ebebeb);
+}
+.simple-little-table th:first-child {
+  text-align: left;
+  padding-left: 20px;
+}
+.simple-little-table tr:first-child th:first-child {
+  -moz-border-radius-topleft: 3px;
+  -webkit-border-top-left-radius: 3px;
+  border-top-left-radius: 3px;
+}
+.simple-little-table tr:first-child th:last-child {
+  -moz-border-radius-topright: 3px;
+  -webkit-border-top-right-radius: 3px;
+  border-top-right-radius: 3px;
+}
+.simple-little-table tr {
+  text-align: center;
+  padding-left: 20px;
+}
+.simple-little-table tr td:first-child {
+  text-align: left;
+  padding-left: 20px;
+  border-left: 0;
+}
+.simple-little-table tr td {
+  padding: 18px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  border-left: 1px solid #e0e0e0;
+
+  background: #fafafa;
+  background: -webkit-gradient(linear, left top, left bottom, from(#fbfbfb), to(#fafafa));
+  background: -moz-linear-gradient(top, #fbfbfb, #fafafa);
+}
+.simple-little-table tr:nth-child(even) td {
+  background: #f6f6f6;
+  background: -webkit-gradient(linear, left top, left bottom, from(#f8f8f8), to(#f6f6f6));
+  background: -moz-linear-gradient(top, #f8f8f8, #f6f6f6);
+}
+.simple-little-table tr:last-child td {
+  border-bottom: 0;
+}
+.simple-little-table tr:last-child td:first-child {
+  -moz-border-radius-bottomleft: 3px;
+  -webkit-border-bottom-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+.simple-little-table tr:last-child td:last-child {
+  -moz-border-radius-bottomright: 3px;
+  -webkit-border-bottom-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+.simple-little-table tr:hover td {
+  background: #f2f2f2;
+  background: -webkit-gradient(linear, left top, left bottom, from(#f2f2f2), to(#f0f0f0));
+  background: -moz-linear-gradient(top, #f2f2f2, #f0f0f0);
+}
+
+.simple-little-table a:link {
+  color: #666;
+  font-weight: bold;
+  text-decoration: none;
+}
+.simple-little-table a:visited {
+  color: #999999;
+  font-weight: bold;
+  text-decoration: none;
+}
+.simple-little-table a:active,
+.simple-little-table a:hover {
+  color: #bd5a35;
+  text-decoration: underline;
+}
+
+.simple-little-table {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666;
+  font-size: 12px;
+  text-shadow: 1px 1px 0px #fff;
+  background: #eaebec;
+  margin: 20px;
+  border: #ccc 1px solid;
+  border-collapse: separate;
+
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+
+  -moz-box-shadow: 0 1px 2px #d1d1d1;
+  -webkit-box-shadow: 0 1px 2px #d1d1d1;
+  box-shadow: 0 1px 2px #d1d1d1;
+  width: 95%;
+}
+
+.simple-little-table th {
+  font-weight: bold;
+  padding: 21px 25px 22px 25px;
+  border-top: 1px solid #fafafa;
+  border-bottom: 1px solid #e0e0e0;
+
+  background: #ededed;
+  background: -webkit-gradient(linear, left top, left bottom, from(#ededed), to(#ebebeb));
+  background: -moz-linear-gradient(top, #ededed, #ebebeb);
+}
+.simple-little-table th:first-child {
+  text-align: left;
+  padding-left: 20px;
+}
+.simple-little-table tr:first-child th:first-child {
+  -moz-border-radius-topleft: 3px;
+  -webkit-border-top-left-radius: 3px;
+  border-top-left-radius: 3px;
+}
+.simple-little-table tr:first-child th:last-child {
+  -moz-border-radius-topright: 3px;
+  -webkit-border-top-right-radius: 3px;
+  border-top-right-radius: 3px;
+}
+.simple-little-table tr {
+  text-align: center;
+  padding-left: 20px;
+}
+.simple-little-table tr td:first-child {
+  text-align: left;
+  padding-left: 20px;
+  border-left: 0;
+}
+.simple-little-table tr td {
+  padding: 18px;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  border-left: 1px solid #e0e0e0;
+
+  background: #fafafa;
+  background: -webkit-gradient(linear, left top, left bottom, from(#fbfbfb), to(#fafafa));
+  background: -moz-linear-gradient(top, #fbfbfb, #fafafa);
+}
+.simple-little-table tr:nth-child(even) td {
+  background: #f6f6f6;
+  background: -webkit-gradient(linear, left top, left bottom, from(#f8f8f8), to(#f6f6f6));
+  background: -moz-linear-gradient(top, #f8f8f8, #f6f6f6);
+}
+.simple-little-table tr:last-child td {
+  border-bottom: 0;
+}
+.simple-little-table tr:last-child td:first-child {
+  -moz-border-radius-bottomleft: 3px;
+  -webkit-border-bottom-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+.simple-little-table tr:last-child td:last-child {
+  -moz-border-radius-bottomright: 3px;
+  -webkit-border-bottom-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+.simple-little-table tr:hover td {
+  background: #f2f2f2;
+  background: -webkit-gradient(linear, left top, left bottom, from(#f2f2f2), to(#f0f0f0));
+  background: -moz-linear-gradient(top, #f2f2f2, #f0f0f0);
+}
+
+.simple-little-table a:link {
+  color: #666;
+  font-weight: bold;
+  text-decoration: none;
+}
+.simple-little-table a:visited {
+  color: #999999;
+  font-weight: bold;
+  text-decoration: none;
+}
+.simple-little-table a:active,
+.simple-little-table a:hover {
+  color: #bd5a35;
+  text-decoration: underline;
+}
+
+/* Sprite */
+.radio,
+.drop li,
+.slct,
+.check {
+  background: url(sprite.png) 0 0 no-repeat;
+}
+
+/* Form */
+.customForm {
+  color: #444444;
+  margin: 2em auto;
+  font: 13px/1.8 Helvetica;
+}
+.customForm input,
+.customForm textarea {
+  font: 13px Helvetica;
+}
+
+/* = Input */
+.customForm input {
+  width: 300px;
+  font-size: 13px;
+  padding: 6px 0 4px 10px;
+  border: 1px solid #cecece;
+  background: #f6f6f6;
+  border-radius: 5px;
+}
+.customForm textarea {
+  display: block;
+  /* = Убираем скролл */
+  overflow: auto;
+
+  /* = Убираем увеличение */
+  resize: none;
+  width: 100%;
+  min-height: 250px;
+
+  /* = Добавим фон, рамку, отступ */
+  background: #f6f6f6;
+  border: 1px solid #cecece;
+  border-radius: 5px 0 0 0;
+  padding: 8px 0 8px 10px;
+}
+/* = Переключатели Radio Button */
+.radio {
+  display: block;
+  height: 25px;
+  background-position: 0 -56px;
+  color: #444;
+  cursor: pointer;
+  text-indent: 22px;
+  font-size: 13px;
+}
+.radio.active {
+  background-position: 0 -86px;
+}
+.radio.error {
+  border-color: #ff0000;
+}
+
+/*	=	CheckBox */
+/* Стилизируем чекбокс, точнее скрываем его */
+.check input[type='checkbox'] {
+  position: absolute;
+  left: -10000px;
+}
+.check {
+  background-position: 0 3px;
+  padding-left: 25px;
+  cursor: pointer;
+  position: relative;
+}
+.check.active {
+  background-position: 0 -27px;
+}
+
+/*	=	Select */
+.slct {
+  display: block;
+  border-radius: 5px;
+  border: 1px solid #cecece;
+  background-color: #f6f6f6;
+  width: 310px;
+  padding: 4px 15px 4px 10px;
+  color: #444;
+  background-position: 290px -145px;
+
+  /*
+		Супер финт обрезаем текст
+		чтобы не вылезал за рамку
+	*/
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  -o-text-overflow: ellipsis;
+}
+.slct.active {
+  border-radius: 5px 5px 0 0;
+  border-bottom: none;
+}
+.drop {
+  margin: 0;
+  padding: 0;
+  width: 310px;
+  border: 1px solid #cecece;
+  border-top: none;
+  display: none;
+  position: absolute;
+  background: #fff;
+}
+.drop li {
+  list-style: none;
+  border-top: 1px dotted #e8e8e8;
+  cursor: pointer;
+  display: block;
+  color: #444;
+  padding: 4px 15px 4px 25px;
+  background-position: 10px -119px;
+}
+.drop li:hover {
+  background-color: #e8e8e8;
+  color: #222;
+}
+
+/*	=	File Load */
+/* Стили для контейнера */
+.file-load-block {
+  width: 310px;
+  height: 35px;
+  overflow: hidden;
+  position: relative;
+}
+/* работаем с инпутом который конкретно file */
+.file-load-block input[type='file'] {
+  /* делаем кроссбраузерную прозрачность */
+  opacity: 0;
+  filter: alpha(opacity=0);
+
+  /* Позиционируем абсолютно отсносительно контейнера по правому краю */
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  /* 
+	Задаем высоту и делаем шрифт огромным 
+	для того чтобы кнопка "обзор" занимала все пространство контейнера
+	*/
+  height: 35px;
+  font-size: 600px;
+
+  /* Ставим наш инпут поверх всего содержимого */
+  z-index: 2;
+  cursor: pointer;
+  width: auto;
+}
+/* Стилизируем инпут и кнопку которые под загрузчиком */
+.file-load-block input[type='text'] {
+  z-index: 1;
+  width: 190px;
+  padding-right: 10px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  -o-text-overflow: ellipsis;
+}
+.file-load-block button {
+  position: absolute;
+  right: 0;
+  top: 2px;
+  width: 90px;
+  height: 28px;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #666;
+  border-radius: 5px;
+  box-shadow: inset 0 2px 2px #ccc;
+}
+.file-load-block .button-hover {
+  box-shadow: 0 0 2px #ccc;
+}
+
+/*	=	Reset Form */
+.reset-form button {
+  width: 90px;
+  height: 28px;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #666;
+  border-radius: 5px;
+  box-shadow: inset 0 2px 2px #ccc;
+  cursor: pointer;
+}
+.reset-form button:hover {
+  box-shadow: 0 0 2px #ccc;
+}
+.reset-form button:active {
+  margin-top: 1px;
+  margin-bottom: -1px;
+  zoom: 1;
+}
+
+/*	=	Form Send */
+button {
+  width: 170px;
+  height: 38px;
+  border: 1px solid #ccc;
+  background: #2dcb73;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  box-shadow: 0 0 2px #ccc;
+}
+button:active {
+  margin-top: 1px;
+  margin-bottom: -1px;
+  zoom: 1;
+}
+
+.styled-select {
+  background: transparent;
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  height: 34px;
+}
+
+/*  */

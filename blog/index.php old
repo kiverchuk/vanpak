@@ -1,0 +1,458 @@
+<?php include "../templates/phone.php"; ?>
+<?php 
+if(!empty($_GET['news'])) {
+	if(substr($_GET['news'],-1) == "/") $_GET['news'] = substr($_GET['news'], 0,-1);
+
+	if(!$news = $db->getRow("SELECT * FROM news WHERE news_slug = ?s", $_GET['news'])){
+		header("location: /404/");
+		die();
+	}
+	$title = $news['news_meta_title'];
+	$meta_keywords = $news['news_meta_keywords'];
+	$meta_desription = $news['news_meta_description'];
+
+	$adjacent_news = $db->getAll("SELECT news.*, IF(news_id >= ?i, news_id - ?i, ?i - news_id) AS diff FROM news WHERE news_id <> ?i ORDER BY diff LIMIT 4", $news['news_id'], $news['news_id'], $news['news_id'], $news['news_id'] );
+}
+else{
+	$news_table = $db->getAll("SELECT * FROM news ORDER BY news_date DESC");
+	$title = "Блог «АйКастомс» о таможенном оформлении, логистике и доставке";
+	$meta_keywords = "Таможенное оформление, логистика, авиа доставка, жд доставка, морская контейнерная доставка";
+	$meta_desription = "Полезная информация о таможенном оформлении, логистике и доставке читайте в нашем блоге.";
+}
+
+function truncate($string, $length=300, $append="&hellip;") {
+  $string = trim($string);
+
+  if(strlen($string) > $length) {
+    $string = wordwrap($string, $length);
+    $string = explode("\n", $string, 2);
+    $string = $string[0] . $append;
+  }
+
+  return $string;
+}
+
+$months = array( 1 => 'января' , 'февраля' , 'марта' , 'апреля' , 'мая' , 'июня' , 'июля' , 'августа' , 'сентября' , 'октября' , 'ноября' , 'декабря' );
+
+?>
+<!DOCTYPE HTML>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title><?php echo $title; ?></title>
+    <meta name="description" content="<?php echo $meta_desription; ?>">
+    <meta name="keywords" content="<?php echo $meta_keywords; ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Custom Browsers Color Start -->
+    <meta name="theme-color" content="#330099">
+    <meta name="msapplication-navbutton-color" content="#330099">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#330099">
+    <!-- Custom Browsers Color End -->
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Fira+Sans:200,300,300i,500&amp;subset=cyrillic" rel="stylesheet">
+	<link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="//eyenewton.ru/scripts/callback.min.js" charset="UTF-8" async="async"></script>
+    <script type="text/javascript">/*<![CDATA[*/var newton_callback_id="0fa3819863719d759ffca5648681fa44";/*]]>*/</script>
+    <meta name="yandex-verification" content="4684e7fe64195643" />
+    <meta name="google-site-verification" content="4ER7TDI-uGd23dK3jgKdKS_e1K8Rm-4bky2xBzMYfpE" />
+    <?php include "../templates/google.php"; ?>
+</head>
+<body>
+<div class="wrapper">
+    <header class="header">
+        <div class="container">
+            <div class="header_top"><a class="logo" href="/"><img src="/img/logo.png" width="544" height="102"
+                                                                  alt="АйКастомс - таможенное оформление, комплексный аутсорсинг ВЭД и быстрая доставка"></a>
+                <div class="header_top_hold">
+                    <div class="phone_wrapp">
+						<a class="phone_num" href="tel:<?php echo $phone2;?>"><?php echo $phone;?></a>
+						<a class="btn" href="#newton">Заказать звонок</a>
+					</div>
+                    <!-- end .phone_wrapp -->
+                    <div class="btn_hold">
+						<a class="btn btn_darkblue" href="/order/">ЗАЯВКА</a>
+                        <a class="btn" href="https://lk.icustoms.ru/login/">Вход</a>
+					</div>
+                    <!-- end .btn_hold -->
+                </div>
+                <!-- end .header_top_hold -->
+            </div>
+            <!-- end .header_top -->
+            <div id="menu_label" title="Menu"><span id="nav-toggle"><span></span></span></div>
+            <!-- end #menu_label -->
+            <nav id="menu_top">
+                <ul>
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/services/">Услуги</a>
+		            <ul>
+                  		<li><a class="link" href="/services/customs_clearance/">Таможенное оформление</a></li>
+		                <li><a class="link" href="/services/foreign_economic_activity/">ВЭД под ключ</a></li>
+                  		<li><a class="link" href="/services/air_delivery/">Срочная авиадоставка</a></li>
+                  		<li><a class="link" href="/services/car_delivery/">Автомобильная доставка</a></li>
+                  		<li><a class="link" href="/services/shipping_by_sea/">Доставка морем</a></li>
+                  		<li><a class="link" href="/services/delivery_by_rail/">Доставка железной дорогой</a></li>
+		            </ul>
+		    </li>
+                    <li><a href="/company/">Компания</a></li>
+                    <li><a href="/advantages/">Преимущества</a></li>
+                    <li><a href="/for_investors/">Инвесторам</a></li>
+                    <li><span class="active">Блог</span>
+                    <li><a href="/contacts/">Контакты</a></li>
+                </ul>
+                <div class="lang_choose">
+                    <span class="lang_item active">Ru</span>
+                    <a class="lang_item" href="/en/company/">En</a>
+                    <a class="lang_item" href="/cn/company/">中国</a>
+                </div>
+            </nav>
+            <!-- end #menu_top -->
+        </div>
+        <!-- end .container -->
+    </header>
+    <!-- end .header -->
+    <div class="content">
+        <main>
+            <section class="fade_slide">
+<!--                <div class="top_image style2">
+                    <div class="bg"></div>
+                    <div class="container">
+                        <div class="text">
+              		<div>Каждому новому клиенту<br>первая декларация бесплатно,<br/> испытайте наш сервис за 0 ₽</div>
+                        </div>
+                        < ! -- end .text- - >
+                        <a class="btn btn_darkblue" href="/contacts/">Свяжитесь с нами</a></div>
+                    < ! - - end .container- - > 
+                </div>
+                <!-- end .top_image-->
+                <div class="top_image style3">
+                    <div class="bg"></div>
+                    <div class="container">
+                        <div class="text">
+                            <div>
+                                ВЭД под ключ,<br/>уменьшим расходы<br/> вашей компании в 7 раз
+                            </div>
+                        </div>
+                        <!-- end .text-->
+                        <a class="btn btn_darkblue" href="/services/foreign_economic_activity/">Аутсорсинг ВЭД под ключ</a></div>
+                    <!-- end .container-->
+                </div>
+                <!-- end .top_image-->
+                <div class="top_image style1">
+                    <div class="bg"></div>
+                    <div class="container">
+                        <div class="text">
+                            <div>Таможенное оформление<br/> электронных компонентов<br/> от 12 000 &#8381; за ДТ в течение дня
+                            </div>
+                        </div>
+                        <!-- end .text-->
+                        <a class="btn btn_darkblue" href="/services/customs_clearance/cost/">Подробнее</a></div>
+                    <!-- end .container-->
+                </div>
+                <!-- end .top_image-->
+	<div class="top_image style-app">
+	  <div class="bg"></div>
+	  <div class="container">
+	    <div class="text">
+	     <div>Приложение АйКастомс<br>
+		iOS и Android
+	      <div class="small">Удобный личный кабинет в вашем телефоне</div>
+	     </div>
+	    </div>
+	<!-- end .text-->
+	<div class="app-download"> <a href="https://apps.apple.com/ru/app/icustoms/id1485284331" target="_blank" rel="nofollow"><img src="/img/appstore.svg" alt=""/></a> <a href="https://play.google.com/store/apps/details?id=com.treshman.icustomsapp" target="_blank" rel="nofollow"><img src="/img/gplay.svg" alt=""/></a> </div>
+	<!-- end .app-download--> 
+	</div>
+	  <!-- end .container--> 
+	</div>
+	<!-- end .top_image-->
+            </section>
+            <!-- end .fade_slide -->
+            <nav class="menu_content">
+                <div class="container">
+                    <a href="/">Главная</a> <span class="m_c_arr"></span> <a href="/blog/">Блог «АйКастомс»</a> 
+                    <?php if(isset($news['news_title'])) echo '<span class="m_c_arr"></span><div class="m_c_text">'.$news['news_title'].'</div>';?>
+                </div>
+                <!-- end .container -->
+            </nav>
+            <!-- end .menu_content -->
+
+
+			<?php
+				if(isset($news_table)){
+					echo "<section class='blog_sec'>
+						<div class='container'>
+						<h1>Блог <span class='ff_minion'>«</span>АйКастомс<span class='ff_minion'>»</span></h1>
+						
+						";
+
+					$news_block[1] = $news_table[0];
+					$news = $news_block[1];
+					echo '<section class="big_bl_txt_sec">
+						<a class="img" href="/blog/'.$news['news_slug'].'">
+							<img src="/img/news/'.$news['news_id'].'-'.$news['news_preview'].'" alt="'.$news['news_title'].'" width="570" height="300">
+						</a>
+						<!-- end .img -->
+						<div class="big_bl_txt_r">
+							<a href="/blog/'.$news['news_slug'].'">
+								<div class="h4">'.$news['news_title'].'</div>
+								<!-- end .h4 -->
+								<div class="txt">'.
+									truncate(strip_tags($news['news_text']), 300).'
+								</div>
+								<!-- end .txt -->
+							</a>
+							<div class="abc"><time class="time" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+						</div>
+						<!-- end .big_bl_txt_r -->
+					</section>';
+
+					$news_block[1] = array_slice($news_table, 1, 6);
+
+					echo '<section class="blog_block_hold">';
+					foreach($news_block[1] as $news){
+                        echo '<div class="blog_block">
+                            <a href="/blog/'.$news['news_slug'].'">
+                                <div class="img"><img src="/img/news/'.$news['news_id'].'-'.$news['news_preview'].'" alt="'.$news['news_title'].'" width="350" height="210">
+                                </div>
+                                <div class="titl">
+                                    '.$news['news_title'].'
+                                </div>
+                                <!-- end .titl -->
+                                <div class="txt">'.
+									truncate(strip_tags($news['news_text']), 300).'
+                                </div>
+                                <!-- end .txt -->
+                            </a>
+                            <div class="abc"><time class="time" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+                        </div>
+                        <!-- end .blog_block -->';
+					}
+                    echo '</section>';
+
+					$news_block[2] = array_slice($news_table, 7, 2);
+					$news_block[3] = array_slice($news_table, 9, 3);
+
+					echo '<section class="blog_block_hold2_sec">
+                        <div class="blog_block_hold2">';
+
+						foreach($news_block[2] as $news){
+							echo '
+                            <a class="b_blk" href="/blog/'.$news['news_slug'].'">
+                                <div class="b_blk_txt_hold">
+                                    <div class="b_blk_txt">
+                                        '.$news['news_title'].'
+                                    </div>
+                                    <!-- end .b_blk_txt -->
+                                    <div class="abc"><time class="time1" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+                                </div>
+                                <!-- end .b_blk_txt_hold -->
+                                <div class="img">
+                                    <img src="/img/news/'.$news['news_id'].'-'.$news['news_preview'].'" alt="'.$news['news_title'].'" width="350" height="440">
+                                </div>
+                                <!-- end .img -->
+                            </a>
+                            <!-- end .b_blk -->
+							';
+						}
+
+                            echo '<div class="b_blk b_blk_last">
+                                <ul>';
+
+								foreach($news_block['3']  as $news){
+                                    echo '<li>
+                                        <a class="b_blk_txt2" href="/blog/'.$news['news_slug'].'">'.$news['news_title'].'</a>
+                                        <div class="abc"><time class="time2" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+                                    </li>';
+								}
+                                echo '</ul>
+                            </div>';
+					echo '</div>
+                        <!-- end .blog_block_hold2 -->
+                    </section>';
+
+					$news_block[4] = array_slice($news_table, 12, 3);
+					echo '<section class="blog_block_hold">';
+					foreach($news_block[4] as $news){
+                        echo '<div class="blog_block">
+                            <a href="/blog/'.$news['news_slug'].'">
+                                <div class="img"><img src="/img/news/'.$news['news_id'].'-'.$news['news_preview'].'" alt="'.$news['news_title'].'" width="350" height="210">
+                                </div>
+                                <div class="titl">
+                                    '.$news['news_title'].'
+                                </div>
+                                <!-- end .titl -->
+                                <div class="txt">
+									'.truncate(strip_tags($news['news_text']), 300).'
+                                </div>
+                                <!-- end .txt -->
+                            </a>
+                            <div class="abc"><time class="time" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+                        </div>
+                        <!-- end .blog_block -->';
+					}
+
+					$news_block[5] = array_slice($news_table, 15);
+					foreach($news_block[5] as $news){
+                        echo '<div class="blog_block hidden">
+                            <a href="/blog/'.$news['news_slug'].'">
+                                <div class="img"><img src="/img/news/'.$news['news_id'].'-'.$news['news_preview'].'" alt="'.$news['news_title'].'" width="350" height="210">
+                                </div>
+                                <div class="titl">
+                                    '.$news['news_title'].'
+                                </div>
+                                <!-- end .titl -->
+                                <div class="txt">
+									'.truncate(strip_tags($news['news_text']), 300).'
+                                </div>
+                                <!-- end .txt -->
+                            </a>
+                            <div class="abc"><time class="time" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>
+							</div>
+                        <!-- end .blog_block -->';
+					}
+
+
+                    echo '</section>';
+
+					echo '<div class="btn_hold">
+                        <a class="btn btn_mid2 btn_blue2 show_all" href="#">Показать еще</a>
+                    </div>';
+										
+					echo "
+						</div>
+					</section>";
+				}
+				else
+				{
+			?>
+            <article class="article_sec">
+                <div class="container">
+                    <section class="main_content"><div class="blogh">
+					<?php
+					
+                        echo "<h1>$news[news_title]</h1>";
+                        $img = "<div style='margin:10px 0; text-align:center;'><span itemprop='image' itemscope itemtype='https://schema.org/ImageObject'><img itemprop='url contentUrl' id='blah' src='/img/news/{$news['news_id']}-{$news['news_preview']}' alt=''></span></div>";
+						$test = explode("</p>", $news['news_text']);
+						$num = floor(count($test) / 2);
+						$test[$num] = $img.$test[$num];
+						$news['news_text'] = implode("</p>", $test);
+
+						echo $news['news_text'];
+						echo '<div class="abc"><time class="article_time" datetime="'.$news['news_date'].'">'.date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])).'</time></div>';
+					?>   
+                    </div></section>
+                    <!-- end .main_content -->
+					<?php if($adjacent_news)
+						{
+					?>
+						<div class="aside_r">
+							<section class="art_sm_nav">
+								
+								<center><h4>Таможенное оформление и логистика</h4>
+								<a class="btn btn_big btn_orange" href="/order/" style="color:#fff;text-decoration:none;font-size:17px" >Отправить запрос</a><br/><br/><b>Под ключ!</b><br/></center>
+							</section><br/>                                                        
+							<section class="art_sm_nav">
+								<h3 class="h6">Новое в блоге</h3>
+								<ul>
+									<?php
+										foreach($adjacent_news as $news)
+										{
+									?>
+									<li>
+										<p>
+											<a href="/blog/<?php echo $news['news_slug'];?>"><?php echo $news['news_title'];?></a>
+										</p>
+										<div class="abc"><time class="art_sm_nav_time" datetime="<?php echo $news['news_date'];?>"><?php echo date("d " . $months[date( 'n' )] . " Y", strtotime($news['news_date'])) ;?></time></div>
+									</li>
+									<?php
+										}
+									?>
+								</ul>
+								<a class="art_more" href="/blog/">Все статьи</a>
+							</section>
+							<!-- end .art_sm_nav -->
+						</div>
+						<!-- end .aside_r  class="btn btn_darkblue btn_mid"   -->
+						<?php
+							}
+						?>
+                </div>
+                <!-- end .container -->
+            </article>
+            <!-- end .article_sec -->
+		<?php
+			}
+		
+		?>
+
+
+		<div class="about_stat">
+			<div class="container">
+			<div class="h2">АйКастомс в&nbsp;цифрах</div>
+				<ul>
+				<li><strong>64 433</strong> Товарных позиций прошли ТО</li>
+				<li><strong>3249</strong> Заказов обработано</li>
+				<li><strong>144</strong> Постоянных клиента</li>
+				<li><strong>18</strong> Специалистов</li>
+				</ul>
+			<div class="year">* данные за 2019 год</div>
+								</div>
+								<!-- end .container--> 
+						</div>
+						<!-- end .about_stat-->
+
+        <section class="about_our_serv_sec">
+        <div class="container">
+          <br/><h2 class="h2">Таможенное оформление, логистика и ВЭД</h2>
+          <div class="about_our_serv_hold">
+		<a class="item monster_button" href="/services/customs_clearance/"> <span class="img"> <span class="animate-pic anim-box"> <span class="anim-circle"></span> <span class="anim-body"></span> <span class="anim-line1"></span> <span class="anim-line2"></span> <span class="anim-line3"></span> <span class="anim-line4"></span> <span class="anim-line5"></span> <span class="anim-face1"></span> <span class="anim-face2"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">Таможенное оформление</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+		<a class="item monster_button" href="/services/foreign_economic_activity/"> <span class="img"><span class="animate-pic anim-calc"> <span class="anim-circle"></span> <span class="anim-cloud1"></span><span class="anim-cloud1-clone"></span> <span class="anim-cloud2"></span><span class="anim-cloud2-clone"></span> <span class="anim-cloud3"></span><span class="anim-cloud3-clone"></span> <span class="anim-paper"></span> <span class="anim-body"></span> <span class="anim-btn1"></span> <span class="anim-btn2"></span> <span class="anim-btn3"></span> <span class="anim-btn4"></span> <span class="anim-btn5"></span> <span class="anim-btn6"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">ВЭД под ключ</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+		<a class="item monster_button" href="/services/air_delivery/"> <span class="img"> <span class="animate-pic anim-plane"> <span class="anim-circle"></span> <span class="anim-line1"></span><span class="anim-line1-clone"></span> <span class="anim-line3"></span><span class="anim-line3-clone"></span> <span class="anim-body"></span> <span class="anim-line2"></span><span class="anim-line2-clone"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">Срочная авиадоставка</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+		<a class="item monster_button" href="/services/car_delivery/"> <span class="img"> <span class="animate-pic anim-express"> <span class="anim-circle"></span> <span class="anim-cloud1"></span><span class="anim-cloud1-clone"></span> <span class="anim-cloud2"></span><span class="anim-cloud2-clone"></span> <span class="anim-body"></span> <span class="anim-dot1"></span><span class="anim-dot1-clone"></span> <span class="anim-dot2"></span><span class="anim-dot2-clone"></span> <span class="anim-dot3"></span><span class="anim-dot3-clone"></span> <span class="anim-dot4"></span><span class="anim-dot4-clone"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">Быстрая автомобильная доставка</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+		<a class="item monster_button" href="/services/shipping_by_sea/"> <span class="img"> <span class="animate-pic anim-ship"> <span class="anim-circle"></span> <span class="anim-cloud1"></span><span class="anim-cloud1-clone"></span> <span class="anim-cloud2"></span><span class="anim-cloud2-clone"></span> <span class="anim-cloud3"></span><span class="anim-cloud3-clone"></span> <span class="anim-wave1"></span><span class="anim-wave1-clone"></span> <span class="anim-body"></span> <span class="anim-wave2"></span> <span class="anim-wave2-clone"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">Доставка морем</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+		<a class="item monster_button" href="/services/delivery_by_rail/"> <span class="img"> <span class="animate-pic anim-train"> <span class="anim-circle"></span> <span class="anim-cloud1"></span><span class="anim-cloud1-clone"></span> <span class="anim-cloud2"></span><span class="anim-cloud2-clone"></span> <span class="anim-cloud3"></span><span class="anim-cloud3-clone"></span> <span class="anim-rails"></span> <span class="anim-tie1"></span> <span class="anim-tie2"></span> <span class="anim-tie3"></span> <span class="anim-body"></span> </span><!-- end .animated-pic--> 
+		</span>
+		<div class="text">Доставка железной дорогой</div>
+		<!-- end .text --> 
+		</a> 
+		<!-- end .item --> 
+          </div>
+          <!-- end .about_our_serv_hold --> 
+        </div>
+        <!-- end .container --> <br/><a class=" btn btn_darkblue btn_mid" href="/company/">Подробнее о сервисе</a>
+      </section>
+      <!-- end .about_our_serv_sec -->
+        </main>
+<?php include "../templates/forma.php"; ?>
+    </div>
+    <!-- end .content -->
+    <div class="footer-place" style="height: 200px; clear:both;"></div>
+</div>
+<!-- end .wrapper -->
+<?php include "../templates/footer.php"; ?>

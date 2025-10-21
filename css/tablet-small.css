@@ -1,0 +1,120 @@
+@charset "utf-8";
+
+@media only screen and (max-width: 1000px) {
+.table-big {
+	margin-left: -20px;
+	margin-right: -20px;
+}
+.table-big th, .table-big td {
+	padding-left: 20px;
+	padding-right: 20px;
+}
+.table-big th:first-child, .table-big td:first-child {
+	padding-left: 20px;
+}
+.table-big th:last-child, .table-big td:last-child {
+	padding-right: 20px;
+}
+.head-main .l, .head-main .r {
+	-webkit-box-flex: 1;
+	    -ms-flex: 1 1 auto;
+	        flex: 1 1 auto;
+}
+.select-lang {
+	margin-left: 20px;
+}
+.head-add-menu {
+	margin-right: -10px;
+	margin-left: 10px;
+}
+.head-add-menu > li > * {
+	padding-left: 10px;
+	padding-right: 10px;
+}
+.head-menu .link {
+	-webkit-box-pack: start;
+	    -ms-flex-pack: start;
+	        justify-content: flex-start;
+}
+.head-menu .link .pic {
+	display: none;
+}
+.foot-subscr .container {
+	display: block;
+}
+.foot-subscr .text, .foot-subscr .inputs {
+	width: auto;
+}
+.foot-subscr .text {
+	padding-right: 0;
+}
+.foot-subscr .inputs {
+	margin-top: 40px;
+}
+.foot-menu .col, .foot-menu .col:last-child {
+	width: 50%;
+	max-width: none;
+}
+.foot-menu .col:not(:last-child) {
+	padding-right: 0;
+}
+.foot-menu .col:nth-child(odd) {
+	padding-right: 20px;
+}
+.foot-bottom .container {
+	display: block;
+}
+.foot-bottom .l {
+	width: auto;
+	padding: 0;
+}
+.foot-bottom .r {
+	width: auto;
+	margin: 40px 0 0 0;
+}
+.product-head .photo {
+	width: 40%;
+	padding-right: 20px;
+}
+.product-head .text {
+	width: 60%;
+}
+.nav-menu .swiper-container {
+	padding: 0 10px;
+}
+.nav-menu .link {
+	height: 64px;
+	font-size: 16px;
+	line-height: 24px;
+	padding: 0 10px;
+}
+.nav-menu.view2 .link {
+	height: 48px;
+}
+.product-summary .link-video {
+	width: calc(40% - 20px);
+}
+.product-summary .text {
+	width: 60%;
+}
+.product-summary .short {
+	width: calc(40% - 20px);
+	padding: 20px;
+	font-size: 14px;
+}
+.grid-catalog {
+	gap: 50px 20px;
+	-ms-grid-columns: (minmax(280px, 1fr))[auto-fill];
+	    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+.contact-us .text {
+	width: 60%;
+}
+.contact-us .form {
+	width: calc(40% - 20px);
+}
+	.solutions ul {margin-left: -20px;
+}
+.solutions li {padding-left: 20px;
+}
+}

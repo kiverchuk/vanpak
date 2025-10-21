@@ -1,0 +1,1 @@
+<html><head><meta http-equiv="refresh" content="0; url=https://dev.vanpak.ru/products/water-activated_adhesive_tape/"></head></html>

@@ -1,0 +1,16 @@
+RewriteEngine On
+
+Order deny,allow
+Deny from all
+Allow from 37.143.19.34
+Allow from 37.75.87.204
+
+
+RewriteCond %{HTTPS} =off 
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [QSA,L]
+
+RewriteCond %{HTTP_HOST} ^www.dev.vanpak.ru$ [NC]
+RewriteRule ^(.*)$ https://dev.vanpak.ru/$1 [R=301,L]
+
+
+ErrorDocument 404 https://dev.vanpak.ru/404/

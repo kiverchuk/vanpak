@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <title>Упаковка для косметики и товаров красоты оптом – упаковочная лента</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://vanpak.ru"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Каталог"
+      }]
+    }
+    </script>
+    <!--social start-->
+
+    <!--Google-->
+    <meta itemprop="name" content="Ванпак имя страницы"/>
+    <meta itemprop="description" content="Описание страницы"/>
+    <meta itemprop="image" content="img/logo.png"/>
+    <!--Twitter-->
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content="Ванпак имя страницы">
+    <meta name="twitter:description" content="Описание страницы"/>
+    <meta name="twitter:image:src" content="img/logo.png"/>
+    <!--Facebook-->
+    <meta property="og:site_name" name="og:site_name" content="Упаковка для косметики и товаров красоты оптом – упаковочная лента"/>
+    <meta property="og:description" name="og:description" content="Закажите изготовление упаковки для косметики на заказ. Мы производим экологичную упаковку для косметики, включая специализированные ленты. Оптовые предложения."/>
+    <meta property="og:image" name="og:image" content="img/logo.png"/>
+    <meta property="og:title" name="og:title" content="Упаковка для косметики и товаров красоты оптом – упаковочная лента"/>
+    <meta property="og:type" name="og:type" content="website"/>
+    <meta property="og:url" name="og:url" content="PLACE_SITE_URL_HERE"/>
+
+    <!--social end-->
+    <link href="../../css/style-old.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet-small.css" rel="stylesheet" type="text/css">
+    <link href="../../css/mobile.css" rel="stylesheet" type="text/css">
+    <?php include ('../../templates/favicon.php'); ?>
+    </head>
+	<style>
+	.header {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 0;
+}
+	.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    padding: 90px 0 80px 0;
+    position: relative;
+}
+
+.nav-menu .link {
+    text-decoration: none !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
+    height: 76px;
+    font: 500 18px / 26px var(--font-family-title);
+    text-transform: uppercase;
+    color: var(--grey);
+    padding: 0 20px;
+    overflow: hidden;
+    -webkit-transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#desc{
+	display:flex;
+}
+#desc .wp-block-column{
+	flex:0 0 50%;
+}
+@media only screen and (max-width: 767px){
+.contact-us {
+    line-height: inherit;
+    padding-bottom: 80px;
+}
+
+
+#desc {
+    display: flex;
+    flex-direction: column;
+}
+#desc .wp-block-column {
+    flex: 0 0 100%;
+}
+
+
+#desc .wp-block-column {
+    flex: 0 0 100%;
+    margin-top: 30px;
+}
+
+
+
+
+
+}
+
+
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+   
+    display: flex;
+}
+
+#desc {
+    display:block;
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.fd{
+	
+	    /* width: calc(50% - 10px); */
+    background: rgb(3 107 184 / 6%);
+    padding: 45px 30px 61px 30px;
+    font-size: 16px;
+    line-height: 24px;
+	
+	
+}
+
+@media only screen and (max-width: 767px){
+#desc {
+  
+    flex: 0 0 100%;
+}
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    display: flex;
+    flex-direction: column;
+}
+}
+
+
+
+	</style>
+ <header class="header">
+<?php include "../../templates/top-txt-baner.php"; ?>
+<?php include "../../templates/head-main.php"; ?>
+<?php include "../../templates/head-menu.php"; ?>
+		</header>
+<body data-rsssl=1 class="product-one-template-default single single-product-one postid-102 translatepress-ru_RU">
+
+
+<div class="mainwrap">
+	
+		<!-- end .header-->
+	
+	
+	
+	
+	
+	
+	<main class="content">
+<article>
+<div class="top-title" style="background-image: url(../../img/beauty-hero.jpg)">
+	<div class="container">
+		<div class="max">
+			<h1>Упаковка для косметики оптом от производителя</h1>
+			<div class="max-in" style="max-width: 778px">Индивидуальная упаковочная лента для косметики и товаров для красоты. Ваши клиенты все чаще покупают косметику и товары для красоты через Интернет. Используйте упаковочные материалы для косметики и упаковочную ленту с индивидуальной печатью, чтобы отправлять посылки, которые защищают продукцию, находящуюся внутри.</div>
+		</div>
+	</div>
+</div>
+<div class="content-section">
+	<div class="container">
+			
+<h2>Упаковка и транспортировка косметики и товаров для красоты и здоровья</h2>
+<p>Занимаетесь продажей декоративной и ухаживающей косметики через Интернет? Наряду с качеством продукта позаботьтесь об упаковке! Так вы гарантируете сохранность товара, получите уверенность в том, что он будет доставлен заказчику целым и невредимым. </p>
+<p>Ответственный подход к выбору упаковки для косметики поможет вам сформировать положительный имидж и обрести хорошую репутацию среди потенциальных клиентов, которые будут покупать товары для красоты только в вашем магазине.</p>
+<h3>Требования к упаковке для косметических средств</h3>
+<p>Как и <a href="/cases/e-commerce/">упаковка для электронной коммерции</a>, упаковочные материалы, используемые для транспортировки косметики, должны отвечать таким требованиям:</p>
+<ul>
+<li>Высокая прочность, обеспечивающая защиту от внешних воздействий, проникновения влаги, кислорода и прочих веществ.
+<li>Экологичность. Предпочтение следует отдавать биоразлагаемой продукции, не способной нанести вред здоровью людей или окружающей среде.
+</ul>
+<p>Крайне важно, чтобы лента для косметики и другая упаковочная тара не вступала в контакт с содержимым, не оказывала воздействия на характеристики и свойства продукта.</p>
+<h4>Водоактивируемый скотч для надежной упаковки и защиты от кражи</h4>
+<p>Компания Ванпак занимается производством клейкой ленты, которая идеально подходит для эффективной фасовки косметики и других товаров для красоты и здоровья. Для изготовления высокопрочной водоактивируемой ленты мы используем экологически чистое биоразлагаемое сырье, которое не загрязняет окружающую среду. Применение новейших технологий позволяет получить универсальный материал, который подходит для работы с продукцией в стеклянной и пластиковой таре, а также в мягкой упаковке. Товар укладывается в коробки, при необходимости – уплотняется в них, чтобы исключить риск скатывания/повреждения в ходе доставки, а затем запечатывается клейкой лентой. Это сводит к нолю риск вскрытия упаковки, кражи или повреждения имущества. </p>
+<h5>Преимущества водоактивируемой крафт ленты от Ванпак:</h5>
+<ul>
+<li>Полная экологичность, абсолютная безопасность для природы и здоровья людей.</li>
+<li>Универсальность. Подходит для упаковки косметических средств в любых емкостях, в т.ч. для фасовки пробников. </li>
+<li>Надежная адгезия. Прочно запечатывает коробки и другую тару, не выступает над ней, обеспечивает стопроцентную защиту от вскрытия. </li>
+<li>Удобство, безопасность использования благодаря совместимости с диспенсерами, которые также можно купить в нашей компании.</li>
+<li>Экономный расход. Чтобы закрыть ящик, достаточно одной ленты, которая к тому же наносится легким движением, что упрощает и значительно ускоряет процесс фасовки.</li>
+</ul>
+<p>Ванпак предлагает качественные упаковочные материалы для транспортировки косметики. Купить их можно оптом и в розницу по доступной цене, с оперативной доставкой в любой регион России. Свяжитесь с нами удобным способом – и менеджеры предоставят детальную консультацию, а также предложат выгодные условия сотрудничества.</p>
+
+
+
+	</div>
+</div>
+</article>	
+				</main>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	</div><!-- main.content -->
+   
+<?php include ('../../templates/footer.php'); ?>
+				
+				
+			

@@ -1,0 +1,1 @@
+<html><head><meta http-equiv="refresh" content="0; url=https://dev.vanpak.ru/?utm_source=box&utm_medium=box&utm_campaign=box"></head></html>

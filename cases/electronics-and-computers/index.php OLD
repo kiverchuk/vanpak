@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <title>Упаковочная лента для компьютеров и электроники – купить оптом и в розницу</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://vanpak.ru"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Каталог"
+      }]
+    }
+    </script>
+    <!--social start-->
+
+    <!--Google-->
+    <meta itemprop="name" content="Ванпак имя страницы"/>
+    <meta itemprop="description" content="Описание страницы"/>
+    <meta itemprop="image" content="img/logo.png"/>
+    <!--Twitter-->
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content="Ванпак имя страницы">
+    <meta name="twitter:description" content="Описание страницы"/>
+    <meta name="twitter:image:src" content="img/logo.png"/>
+    <!--Facebook-->
+    <meta property="og:site_name" name="og:site_name" content="Упаковочная лента для компьютеров и электроники – купить оптом и в розницу"/>
+    <meta property="og:description" name="og:description" content="Нужна упаковка для перевозки компьютера? Мы предлагаем картонные коробки и упаковочные ленты для надежной защиты вашего ПК и электроники. Оформите заказ онлайн!"/>
+    <meta property="og:image" name="og:image" content="img/logo.png"/>
+    <meta property="og:title" name="og:title" content="Упаковочная лента для компьютеров и электроники – купить оптом и в розницу"/>
+    <meta property="og:type" name="og:type" content="website"/>
+    <meta property="og:url" name="og:url" content="PLACE_SITE_URL_HERE"/>
+
+    <!--social end-->
+    <link href="../../css/style-old.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet-small.css" rel="stylesheet" type="text/css">
+    <link href="../../css/mobile.css" rel="stylesheet" type="text/css">
+    <?php include ('../../templates/favicon.php'); ?>
+    </head>
+	<style>
+	.header {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 0;
+}
+	.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    padding: 90px 0 80px 0;
+    position: relative;
+}
+
+.nav-menu .link {
+    text-decoration: none !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
+    height: 76px;
+    font: 500 18px / 26px var(--font-family-title);
+    text-transform: uppercase;
+    color: var(--grey);
+    padding: 0 20px;
+    overflow: hidden;
+    -webkit-transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#desc{
+	display:flex;
+}
+#desc .wp-block-column{
+	flex:0 0 50%;
+}
+@media only screen and (max-width: 767px){
+.contact-us {
+    line-height: inherit;
+    padding-bottom: 80px;
+}
+
+
+#desc {
+    display: flex;
+    flex-direction: column;
+}
+#desc .wp-block-column {
+    flex: 0 0 100%;
+}
+
+
+#desc .wp-block-column {
+    flex: 0 0 100%;
+    margin-top: 30px;
+}
+
+
+
+
+
+}
+
+
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+   
+    display: flex;
+}
+
+#desc {
+    display:block;
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.fd{
+	
+	    /* width: calc(50% - 10px); */
+    background: rgb(3 107 184 / 6%);
+    padding: 45px 30px 61px 30px;
+    font-size: 16px;
+    line-height: 24px;
+	
+	
+}
+
+@media only screen and (max-width: 767px){
+#desc {
+  
+    flex: 0 0 100%;
+}
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    display: flex;
+    flex-direction: column;
+}
+}
+.wp-block-image .alignright {
+    float: right;
+    margin: 0.5em 0 0.5em 1em;
+}
+.wp-block-image img {
+    box-sizing: border-box;
+    height: auto;
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
+
+	</style>
+ <header class="header">
+<?php include "../../templates/top-txt-baner.php"; ?>
+<?php include "../../templates/head-main.php"; ?>
+<?php include "../../templates/head-menu.php"; ?>
+		</header>
+<body data-rsssl=1 class="product-one-template-default single single-product-one postid-102 translatepress-ru_RU">
+
+
+<div class="mainwrap">
+	
+		<!-- end .header-->
+	
+	
+	
+	
+	
+	<main class="content">
+<article>
+<div class="top-title" style="background-image: url(../../img/electronics-hero.jpg)">
+	<div class="container">
+		<div class="max">
+			<h1>Качественная упаковка для компьютеров и электроники</h1>
+			<div class="max-in" style="max-width: 778px">Безопасность упаковки приоритетна для электронной коммерции и транспортировки бытовой электроники. Чтобы соответствовать высоким требованиям к доставке и сохранять клиентов довольными, выбирайте упаковочную ленту повышенной прочности, которая гарантирует сохранность отправления.</div>
+		</div>
+	</div>
+</div>
+<div class="content-section">
+	<div class="container">
+			
+<h2>Упаковка и транспортировка электроники и компьютеров</h2>
+<p>Вы занимаетесь продажей электроники и компьютерной техники? Позаботьтесь о том, чтобы товар был доставлен покупателю в целостности и сохранности – купите качественные упаковочные материалы, предназначенные для подготовки к транспортировке этой категории продукции. Здесь, как и в <a href="/cases/health-and-beauty/">упаковке для косметики</a>, есть свои нюансы, которые необходимо учитывать в ходе организации доставки.</p>
+<h3>Транспортировка электроники: важные нюансы</h3>
+<p>Требования к упаковке для компьютера, телевизора, игровых и других электронных устройств очевидны: она должна быть прочной, надежной, обеспечивать хорошую амортизацию и защиту от любых внешних воздействий во время перевозки. При выборе тары важно учитывать вес и габариты товара: логично, что коробка для компьютера будет больше, чем для игровой приставки. </p>
+<p>Обязательные свойства качественных упаковочных материалов:</p>
+<ul>
+<li>Защита от пыли, влаги, механических воздействий.</li>
+<li>Достаточная прочность, чтобы противостоять деформациям в ходе транспортировки.</li>
+<li>Способность смягчать удары для защиты телевизоров и других устройств от повреждений.</li>
+<li>Небольшой вес, чтобы не утяжелять отправление и тем самым способствовать сокращению расходов на организацию перевозки.</li>
+</ul>
+<h4>Водоактивируемая крафт-лента для надежной и безопасной перевозки электроники</h4>
+<p>Какой качественной ни была бы упаковка, для гарантии сохранности дорогостоящего груза ее необходимо запечатать. С этой целью компания Ванпак выпускает водоактивируемый скотч – универсальный упаковочный материал, предназначенный для запечатывания картонных коробок с компьютерами, ТВ и другой техникой. Он защищает от вскрытия, а значит, от несанкционированного доступа, предотвращает кражи и порчу имущества. В отличие от обычного полиэтилена, профессионально выглядит и способствует формированию положительного имиджа магазина. </p>
+<h5>Купить водоактивируемую ленту стоит по целому ряду причин:</h5>
+<ul>
+<li>Отличная адгезия с картоном. Коробка для электроники будет прочно закрыта, посторонние не узнают, что находится внутри.</li>
+<li>Простота и удобство эксплуатации.</li>
+<li>Экономный расход. Чтобы запечатать коробку, достаточно всего одной полосы.</li>
+<li>Безопасность и эффективность использования. Работать с материалом очень легко, он не требует от упаковщика никаких усилий, что значительно ускоряет подготовку к транспортировке.</li>
+</ul>
+Заинтересовались продукцией для качественной упаковки картонной и другой тары? Свяжитесь с представителями компании One Pack, и они подскажут, сколько стоит товар, какими свойствами он обладает. Наши менеджеры помогут подобрать оптимальное решение для работы с электроникой и компьютерной техникой и ответят на все ваши вопросы. Мы занимаемся продажей сертифицированной продукции для упаковки, обеспечиваем ее оперативную доставку в любой регион России. 
+
+
+
+
+
+
+
+	</div>
+</div>
+</article>	
+				</main>
+				
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	</div><!-- main.content -->
+   
+<?php include ('../../templates/footer.php'); ?>
+				
+		

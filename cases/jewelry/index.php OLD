@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <title>Упаковочная лента для ювелирных изделий - купить на заказ и оптом</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://vanpak.ru"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Каталог"
+      }]
+    }
+    </script>
+    <!--social start-->
+
+    <!--Google-->
+    <meta itemprop="name" content="Ванпак имя страницы"/>
+    <meta itemprop="description" content="Описание страницы"/>
+    <meta itemprop="image" content="img/logo.png"/>
+    <!--Twitter-->
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content="Ванпак имя страницы">
+    <meta name="twitter:description" content="Описание страницы"/>
+    <meta name="twitter:image:src" content="img/logo.png"/>
+    <!--Facebook-->
+    <meta property="og:site_name" name="og:site_name" content="Упаковочная лента для ювелирных изделий - купить на заказ и оптом"/>
+    <meta property="og:description" name="og:description" content="Широкий выбор лент и упаковки для ювелирных изделий. Закажите качественные упаковочные материалы для украшений с доставкой по России."/>
+    <meta property="og:image" name="og:image" content="img/logo.png"/>
+    <meta property="og:title" name="og:title" content="Упаковочная лента для ювелирных изделий - купить на заказ и оптом"/>
+    <meta property="og:type" name="og:type" content="website"/>
+    <meta property="og:url" name="og:url" content="PLACE_SITE_URL_HERE"/>
+
+    <!--social end-->
+    <link href="../../css/style-old.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet.css" rel="stylesheet" type="text/css">
+    <link href="../../css/tablet-small.css" rel="stylesheet" type="text/css">
+    <link href="../../css/mobile.css" rel="stylesheet" type="text/css">
+    <?php include ('../../templates/favicon.php'); ?>
+    </head>
+	<style>
+	.header {
+    -webkit-box-ordinal-group: 2;
+    -ms-flex-order: 1;
+    order: 0;
+}
+	.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    padding: 90px 0 80px 0;
+    position: relative;
+}
+
+.nav-menu .link {
+    text-decoration: none !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
+    height: 76px;
+    font: 500 18px / 26px var(--font-family-title);
+    text-transform: uppercase;
+    color: var(--grey);
+    padding: 0 20px;
+    overflow: hidden;
+    -webkit-transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    transition: color 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+#desc{
+	display:flex;
+}
+#desc .wp-block-column{
+	flex:0 0 50%;
+}
+@media only screen and (max-width: 767px){
+.contact-us {
+    line-height: inherit;
+    padding-bottom: 80px;
+}
+
+
+#desc {
+    display: flex;
+    flex-direction: column;
+}
+#desc .wp-block-column {
+    flex: 0 0 100%;
+}
+
+
+#desc .wp-block-column {
+    flex: 0 0 100%;
+    margin-top: 30px;
+}
+
+
+
+
+
+}
+
+
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+   
+    display: flex;
+}
+
+#desc {
+    display:block;
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.fd{
+	
+	    /* width: calc(50% - 10px); */
+    background: rgb(3 107 184 / 6%);
+    padding: 45px 30px 61px 30px;
+    font-size: 16px;
+    line-height: 24px;
+	
+	
+}
+
+@media only screen and (max-width: 767px){
+#desc {
+  
+    flex: 0 0 100%;
+}
+.product-one-template-default .content > article >.container > .sections-with-nav > [class^="wp-block"] {
+    display: flex;
+    flex-direction: column;
+}
+}
+
+
+
+	</style>
+ <header class="header">
+<?php include "../../templates/top-txt-baner.php"; ?>
+<?php include "../../templates/head-main.php"; ?>
+<?php include "../../templates/head-menu.php"; ?>
+		</header>
+<body data-rsssl=1 class="product-one-template-default single single-product-one postid-102 translatepress-ru_RU">
+
+
+<div class="mainwrap">
+	
+		<!-- end .header-->
+	
+	
+	
+	
+	
+	<main class="content">
+<article>
+<div class="top-title" style="background-image: url(../../img/jewelry-hero.jpg)">
+	<div class="container">
+		<div class="max">
+			<h1>Ленты и упаковочные материалы для ювелирных изделий</h1>
+			<div class="max-in" style="max-width: 778px">Ваши покупатели с нетерпением ждут получения ювелирных изделий, которые они заказали через Интернет. Они ожидают, что их посылка будет доставлена в целости и сохранности. Ваша задача - сделать так, чтобы они не были разочарованы.</div>
+		</div>
+	</div>
+</div>
+<div class="content-section">
+	<div class="container">
+			
+<h2 class="wp-block-heading">Упаковка и транспортировка ювелирных изделий и украшений</h2>
+
+<p>Ювелирные изделия – специфический товар, который требует особо внимательного отношения. Причина кроется в стоимости: эта категория продукции относится к высшему ценовому сегменту, где важно все, начиная с подтвержденного документально высочайшего качества товара, заканчивая надежной и при этом стильной упаковкой. </p>
+<p>Если вы занимаетесь продажей ювелирных украшений в Сети, позаботьтесь о том, чтобы заказчику товар был доставлен в целостности и сохранности, а у вашего магазина сформировался положительный имидж. Далеко не последнюю роль в этом играет использование оригинальных упаковочных материалов для ювелирных изделий, которые вы можете купить в компании One Pack. Мы продаем упаковочные материалы оптом, выпускаем под заказ сертифицированную продукцию высочайшего качества, полностью соответствующую строгим мировым стандартам.</p>
+<h3>Надежная защита ценных вещей с помощью водоактивируемой крафт ленты</h3>
+<p>Клиенты, сделавшие столь дорогостоящую покупку, вам, как продавцу, доверяют ее транспортировку. К организации процесса необходимо подойти со всей ответственностью. Важно правильно подобрать упаковочный материал, который защитит вещь от повреждений, негативных внешних воздействий и несанкционированного доступа.</p>
+<p>Считается, что с перечисленными задачами хорошо справляется классическая пластиковая лента, однако это самый дешевый материал, который подходит для товаров бюджетной ценовой категории, используется преимущественно как <a href="/cases/household-goods/">упаковка для перевозки мебели и переезда</a>. Вы же имеете дело с элитной продукцией класса «люкс», упаковать которую в обычную пленку – значит, ударить в грязь лицом перед клиентами.</p>
+<p>Куда более разумным решением станет заказ водоактивируемого скотча, изготовлением и оптовой продажей которого занимается компания One Pack. Это лучшая на сегодняшний день упаковка для ювелирных изделий, обладающая целым рядом преимуществ:</p>
+<ul>
+<li>Высокая прочность, надежная защита от вскрытия.</li>
+<li>Удобство эксплуатации.</li>
+<li>Экономный расход.</li>
+<li>Стильный дизайн, способствующий формированию положительного имиджа компании клиента.</li>
+</ul>
+<p>В процессе производства водоактивируемой ленты используются безопасное, экологически чистое сырье, которое не несет вреда здоровью людей и окружающей среде. Такая упаковка позволит быстро подготовить посылку к перевозке, гарантирует ее сохранность и исключит риск кражи. Даже если внутри коробки находится дорогостоящий подарок, никто об этом не узнает благодаря правильному подбору упаковочного материала.</p>
+<p>Лента легко приклеивается к подарочной упаковке, обеспечивая надежную фиксацию, куда более прочную, чем в случаях с пластиковыми аналогами. Отклеить ее невозможно, а значит, находящееся внутри изделие останется целым и невредимым, не попадет в руки злоумышленников. К тому же материал профессионально выглядит и экономно расходуется: чтобы подготовить посылку к транспортировке, достаточно всего одной полосы водоактивируемого скотча.</p>
+
+
+
+
+
+
+
+
+	</div>
+</div>
+</article>	
+				</main>
+	
+	
+	 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	</div><!-- main.content -->
+   
+<?php include ('../../templates/footer.php'); ?>
+				
+				
+		

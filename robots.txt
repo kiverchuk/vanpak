@@ -1,0 +1,45 @@
+User-agent: *
+Disallow: /cart/
+Disallow: /?p=*
+Disallow: /*?inputline=
+Disallow: /index2.php
+Disallow: /test*
+Disallow: /*?title=
+Disallow: */utm*
+Sitemap: https://dev.vanpak.ru/sitemap.xml
+
+
+User-Agent: Googlebot
+Disallow: /cart/
+Disallow: /?p=*
+Disallow: /*?inputline=
+Disallow: /index2.php
+Disallow: /test*
+Disallow: /*?title=
+Disallow: */utm*
+Allow: */*.jpg
+Allow: */*.gif
+Allow: */*.JPEG
+Allow: */*.svg
+Allow: */*.js
+Allow: */*.css
+Sitemap: https://dev.vanpak.ru/sitemap.xml
+
+User-agent: Yandex
+Disallow: /cart/
+Disallow: /?p=*
+Disallow: /*?inputline=
+Disallow: /index2.php
+Disallow: /test*
+Disallow: /*?title=
+Clean-param: utm&utm_author&utm_campaign&utm_content&utm_medium&utm_site&utm_source&utm_term&_gl&ysclid&etext&ycilyd&ylcyd&ycylid
+Sitemap: https://dev.vanpak.ru/sitemap.xml
+
+User-Agent: Wget
+Disallow: /
+
+User-Agent: DISCo Pump
+Disallow: /
+
+User-agent: ia_archiver
+Disallow: /

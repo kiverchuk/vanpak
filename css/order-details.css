@@ -1,0 +1,312 @@
+@charset "UTF-8";
+.order-details {
+		margin-top: 40px;
+		--stroke: #E5E7EB;
+		margin: 0 auto;
+		max-width: 1110px;
+}
+@media only screen and (min-width: 1180px) {
+		.order-details {
+				margin-top: 85px;
+		}
+}
+.order-details:after {
+		content: ' ';
+		clear: both;
+		display: block;
+		width: 0;
+		height: 0;
+		overflow: hidden;
+		font-size: 0;
+}
+.order-details .h1 {
+		text-align: center;
+		margin-bottom: 52px;
+		line-height: 1.2;
+}
+.order-details .h1 > * {
+		white-space: nowrap;
+}
+.order-details .h2 {
+		text-align: center;
+		margin: 60px 0 20px 0;
+		font-weight: bold;
+		font-size: 18px;
+		line-height: 1.2;
+}
+.order-status-slider {
+		margin-bottom: 30px;
+		font-weight: normal;
+		font-size: 14px;
+		line-height: 18px;
+		--stroke: #DCDCDC;
+		color: var(--grey);
+		container-type: inline-size;
+		container-name: order-status-slider;
+}
+@container order-status-slider (max-width: 1021px) {
+		.order-status-slider .swiper {
+				width: 146px !important;
+				margin: 0 auto !important;
+		}
+}
+.order-status-slider .swiper-slide {
+		width: 146px;
+		position: relative;
+		padding: 0 0 37px 0;
+		text-align: center;
+		height: auto !important;
+}
+.order-status-slider .swiper-slide:first-child {
+		margin-left: auto;
+}
+.order-status-slider .swiper-slide:last-child {
+		margin-right: auto;
+}
+.order-status-slider .swiper-slide:not(:last-child):before {
+		content: '';
+		display: block;
+		margin: 0;
+		top: auto;
+		position: absolute;
+		bottom: 12px;
+		width: 100%;
+		left: 50%;
+		height: 1px;
+		background: var(--stroke);
+}
+.order-status-slider .swiper-slide:after {
+		content: '';
+		position: absolute;
+		width: 15px;
+		height: 15px;
+		left: 50%;
+		bottom: 5px;
+		transform: translate3d(-50%, 0, 0);
+		border: 1px solid var(--stroke);
+		border-radius: 50%;
+		background: var(--white) url("/img/status-check/check-grey.svg") no-repeat 50% 50%;
+		background-size: 10px auto;
+		box-shadow: 0 0 0 5px var(--white);
+}
+.order-status-slider .swiper-slide.done:after {
+		background-color: var(--main);
+		border-color: var(--main);
+		background-image: url("/img/status-check/check-white.svg");
+}
+.order-status-slider .swiper-slide.active {
+		color: var(--main);
+		font-weight: 500;
+}
+.order-status-slider .swiper-slide.active:after {
+		border-color: var(--green);
+		background-color: var(--green);
+		background-image: url("/img/status-check/check-white-big.svg");
+		background-size: 12px auto;
+		width: 25px;
+		height: 25px;
+		bottom: 0;
+}
+.order-details table {
+		border-collapse: collapse;
+		width: 100%;
+		margin: 0;
+		padding: 0;
+		background: none;
+		border: 0;
+}
+.order-details th, .order-details td {
+		text-align: left;
+		vertical-align: middle;
+		padding: 0 10px;
+		border-style: solid;
+		border-width: 1px 0;
+		border-color: var(--stroke);
+}
+.order-details th:first-child, .order-details td:first-child {
+		padding-left: 20px;
+		border-left-width: 1px;
+}
+.order-details th:last-child, .order-details td:last-child {
+		padding-right: 20px;
+		border-right-width: 1px;
+}
+.order-details th {
+		background: var(--bg-grey);
+		border-color: var(--bg-grey);
+		border-bottom-color: var(--stroke);
+		font-weight: normal;
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 22px;
+		color: var(--grey);
+		padding-top: 5px;
+		padding-bottom: 5px;
+		height: 50px;
+}
+.order-details .align-center {
+		text-align: center;
+}
+.order-details .align-right {
+		text-align: right;
+}
+.order-details .details {
+		font-size: 14px;
+		line-height: 20px;
+		overflow-x: auto;
+}
+.order-details .details td {
+		padding-top: 5px;
+		padding-bottom: 5px;
+		height: 50px;
+		width: 50%;
+}
+.order-details .details tr:nth-child(odd) td {
+		background-color: var(--bg-grey);
+}
+@media only screen and (min-width: 1180px) {
+		.order-details .details {
+				font-size: 16px;
+				line-height: 20px;
+		}
+}
+.order-details .links {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 20px;
+		margin: 20px 0 0 0;
+}
+.order-details .links .btn {
+		padding: 0 30px;
+}
+.order-details .contains {
+		font-size: 16px;
+		line-height: 22px;
+}
+.order-details .contains td {
+		padding-top: 20px;
+		padding-bottom: 20px;
+		height: 100px;
+		min-width: 140px;
+}
+.order-details .contains .td-image {
+		width: 1px;
+		min-width: 0;
+}
+.order-details .contains .image {
+		position: relative;
+		display: block;
+		width: 60px;
+		height: 60px;
+		border-radius: 4px;
+		overflow: hidden;
+		backface-visibility: hidden;
+}
+.order-details .contains .image img {
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+		object-position: center;
+}
+.order-details .contains .td-text a:not(.btn) {
+		color: inherit;
+		text-decoration: none;
+		transition: color 0.4s ease;
+}
+@media (pointer:fine) {
+		.order-details .contains .td-text a:not(.btn):hover {
+				color: var(--green);
+		}
+}
+@media only screen and (max-width: 899px) {
+		.order-details .contains table, .order-details .contains thead, .order-details .contains tbody, .order-details .contains tr, .order-details .contains th, .order-details .contains td {
+				display: block;
+		}
+		.order-details .contains tr:has(th) {
+				background: var(--bg-grey);
+				min-height: 50px;
+				display: flex;
+				align-items: center;
+				padding: 5px 20px;
+		}
+		.order-details .contains th {
+				display: flex;
+				align-items: center;
+				background: none;
+				border: 0;
+				margin: 0;
+				padding: 0;
+				height: auto;
+		}
+		.order-details .contains th:not(:first-child) {
+				display: none;
+		}
+		.order-details .contains tr:has(td) {
+				display: flex;
+				align-items: center;
+				flex-wrap: wrap;
+				justify-content: space-between;
+				gap: 20px 0;
+				border: 1px solid var(--stroke);
+				padding: 20px;
+		}
+		.order-details .contains tr:has(td):not(:last-child) {
+				margin-bottom: -1px;
+		}
+		.order-details .contains td {
+				border: 0;
+				height: auto;
+				margin: 0;
+				padding: 0;
+				width: auto;
+				min-height: 0;
+				min-width: 0;
+				background: none;
+		}
+		.order-details .contains .td-image {
+				flex: 0 0 auto;
+				width: 60px;
+				align-self: flex-start;
+		}
+		.order-details .contains .td-text {
+				flex: 0 0 auto;
+				width: calc(100% - 60px);
+				padding-left: 20px;
+		}
+}
+.order-details .total {
+		float: right;
+		width: 100%;
+		font-size: 16px;
+		line-height: 24px;
+		background: var(--bg-grey);
+		padding: 30px 20px;
+}
+@media only screen and (min-width: 640px) {
+		.order-details .total {
+				max-width: 397px;
+		}
+}
+.order-details .total td {
+		border: 0;
+		padding: 0 0 15px 0;
+}
+.order-details .total td:last-child:not(:first-child) {
+		text-align: right;
+		white-space: nowrap;
+}
+.order-details .total .big td {
+		padding-top: 5px;
+		padding-bottom: 0;
+		font-weight: bold;
+		font-size: 20px;
+		line-height: 30px;
+}
+.order-details .total .big td:before {
+		content: '';
+		display: block;
+		height: 1px;
+		background: var(--stroke);
+		margin-bottom: 20px;
+}

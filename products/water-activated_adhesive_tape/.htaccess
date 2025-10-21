@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteBase   /products/water-activated_adhesive_tape/
+RewriteRule (.*) index.php?staff=$1

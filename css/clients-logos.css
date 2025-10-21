@@ -1,0 +1,40 @@
+@charset "UTF-8";
+.clients-logos {
+		padding-left: 0;
+		padding-right: 0;
+		mask-image: linear-gradient(to right, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 1) clamp(50px, 7.5rem, 120px), rgba(0, 0, 0, 1) calc(100% - clamp(50px, 7.5rem, 120px)), rgba(0, 0, 0, 0) 100%);
+		pointer-events: none !important;
+}
+.clients-logos .swiper-wrapper {
+		height: 130px;
+		transition-timing-function: linear !important;
+}
+.clients-logos .swiper-slide {
+		padding: 0 20px;
+		width: 185px;
+		height: 100%;
+		display: flex !important;
+		align-items: center;
+		justify-content: center;
+}
+.clients-logos .swiper-slide img {
+		height: 30px;
+		width: auto;
+		max-width: 100%;
+		object-fit: contain;
+		object-position: center;
+		display: block;
+		margin: 0 auto;
+}
+@media only screen and (min-width: 1180px) {
+		.clients-logos .swiper-wrapper {
+				height: 160px;
+		}
+		.clients-logos .swiper-slide {
+				width: 394px;
+				padding-top: 20px;
+		}
+		.clients-logos .swiper-slide img {
+				height: 40px;
+		}
+}

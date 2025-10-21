@@ -1,0 +1,55 @@
+@charset "UTF-8";
+
+.main-content {
+  background-color: #f5f5f5;
+}
+
+.logo-card {
+  height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+  background-color: var(--white);
+  container-type: inline-size;
+  container-name: cases-card;
+  border-radius: 24px;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+
+.logo-card .image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  z-index: 1;
+}
+@container logo-card (min-width: 500px) {
+}
+.logo-grid,
+.logo-grid > li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.logo-grid > li:before {
+  display: none;
+}
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 24px;
+}
+@media only screen and (min-width: 1180px) {
+  .logo-card {
+    border-radius: 24px;
+  }
+  .logo-grid {
+    gap: 24px;
+  }
+}

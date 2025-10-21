@@ -1,0 +1,20 @@
+@charset "utf-8";
+
+@media only screen and (max-width: 1219px) {
+.head-benefits ul {
+	margin-left: -30px;
+}
+.head-benefits li {
+	padding-left: 30px;
+}
+.head-menu .main {
+	margin: 0 -10px;
+}
+.head-menu .link {
+	padding-left: 10px;
+	padding-right: 10px;
+}
+.head-menu .link .pic {
+	height: 32px;
+}
+}

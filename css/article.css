@@ -1,0 +1,81 @@
+@charset "UTF-8";
+@media only screen and (min-width: 1180px) {
+		.article-section {
+				--side: 210px;
+		}
+}
+@media only screen and (min-width: 1380px) {
+		.article-section {
+				--side: 254px;
+		}
+}
+@media only screen and (min-width: 1749px) and (max-width: 1879px) {
+		.article-section {
+				--side: calc(100vw - 1495px);
+		}
+}
+@media only screen and (min-width: 1880px) and (max-width: 1919px) {
+		.article-section {
+				--side: calc(345px + (100vw - 1800px) / 2);
+		}
+}
+@media only screen and (min-width: 1920px) {
+		.article-section {
+				--side: 405px;
+		}
+}
+.article {
+		margin: 0 0 50px 0;
+		padding: 0;
+		display: block;
+		font-size: 16px;
+		line-height: 28px;
+		--stroke: #e4e4e7;
+}
+.article p, .article ol, .article ul {
+		margin: 24px 0;
+}
+.article h1 {
+		line-height: 1.2;
+		margin-bottom: 24px;
+}
+.article h2 {
+		font-size: 24px;
+		line-height: 1.5;
+		padding: 0 0 24px 0;
+		border-bottom: 1px solid var(--stroke);
+		margin: 64px 0 24px 0;
+}
+@media only screen and (min-width: 1180px) {
+		.article h1 {
+				margin-bottom: 30px;
+		}
+}
+.article a:not(.btn) {
+		text-decoration: none;
+}
+@media (pointer:fine) {
+		.article a:not(.btn):hover {
+				text-decoration: underline;
+		}
+}
+.article > *:not(.breadcrumbs):first-child {
+		margin-top: 0 !important;
+}
+.article > *:last-child {
+		margin-bottom: 0 !important;
+}
+.article-image {
+		display: block;
+		margin: 28px 0;
+		padding: 0;
+}
+.article-image img {
+		width: 100%;
+		height: auto;
+		object-fit: cover;
+		object-position: center;
+		border-radius: 16px;
+		aspect-ratio: 1110/400;
+		min-height: 180px;
+}

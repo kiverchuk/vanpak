@@ -1,0 +1,546 @@
+<?php
+	require_once($_SERVER['DOCUMENT_ROOT']."/config.php");
+
+if (!empty($_GET['news'])) {
+	if (substr($_GET['news'], -1) == "/") $_GET['news'] = substr($_GET['news'], 0, -1);
+
+	if (!$news = $db->getRow("SELECT * FROM news WHERE news_slug = ?s", $_GET['news'])) {
+		header("location: /404/");
+		die();
+	}
+	$title = $news['news_meta_title'];
+	$meta_keywords = $news['news_meta_keywords'];
+	$meta_desription = $news['news_meta_description'];
+
+	$adjacent_news = $db->getAll("SELECT news.*, IF(news_id >= ?i, news_id - ?i, ?i - news_id) AS diff FROM news WHERE news_id <> ?i ORDER BY diff LIMIT 4", $news['news_id'], $news['news_id'], $news['news_id'], $news['news_id']);
+} else {
+	$news_table = $db->getAll("SELECT * FROM news ORDER BY news_date DESC");
+	$title = "Блог о эффективной и экологичной упаковке «Ванпак»";
+	$meta_keywords = "Водоактивируемая лента и скотч сотовая крафт бумага";
+	$meta_desription = "Всё о эффективной и экологичной упаковке для для электронной коммерции. Упаковочные материалы высокого качества от Ванпак.";
+}
+
+function truncate($string, $length = 300, $append = "&hellip;")
+{
+	$string = trim($string);
+
+	if (strlen($string) > $length) {
+		$string = wordwrap($string, $length);
+		$string = explode("\n", $string, 2);
+		$string = $string[0] . $append;
+	}
+
+	return $string;
+}
+
+$months = array(1 => 'января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря');
+
+$alreadyInserted = false;
+
+?>
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+<title><?php echo $title; ?></title>
+<meta name="description" content="<?php echo $meta_desription; ?>">
+<meta name="keywords" content="<?php echo $meta_keywords; ?>">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+</style>
+<link href="../css/style.css" rel="stylesheet" type="text/css">
+<link href="../css/article.css" rel="stylesheet" type="text/css">
+
+<link href="/css/hero-section.css" rel="stylesheet" type="text/css">
+<link href="/css/blog.css" rel="stylesheet" type="text/css">
+<link href="/css/faq-section.css" rel="stylesheet" type="text/css">
+
+<?php include ('../templates/new/favicon.php'); ?>
+</head>
+<body>
+<div class="mainwrap">
+<?php include "../templates/new/header.php"; ?>
+		<div class="main-content">
+
+
+
+				<?php
+				if (isset($news_table)) {
+					echo "
+
+
+
+						";
+
+					$news_block[1] = $news_table[0];
+					$news = $news_block[1];
+					echo '
+
+
+
+
+				<div class="content-section bg-beige">
+						<nav class="breadcrumbs">
+								<ul>
+										<li><a href="/index2.php">Главная</a></li>
+								</ul>
+						</nav>
+						<!-- end .breadcrumbs-->
+
+						<h1 class="page-title">Блог о эффективной и экологичной упаковке</h1>
+						
+
+						<ul class="blog-grid">
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b1.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b2.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Переход от пластиковой упаковки к бумажной</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b3.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b4.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Переход от пластиковой упаковки к бумажной</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b5.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b6.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b7.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Переход от пластиковой упаковки к бумажной</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b8.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+								<li> <a class="blog-card">
+										<div class="image"><img class="to-scale" src="/img/temp/b9.png" alt=""/></div>
+										<div class="text">
+												<div class="name">Переход от пластиковой упаковки к бумажной</div>
+												<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+										</div>
+										</a><!-- end .blog-card--> 
+								</li>
+						</ul>
+						<!-- end .blog-grid-->
+						<div class="link-more"><a class="btn btn-stroke-dark"><span>Больше новостей</span></a></div>
+				</div>
+				<!-- end .content-section--> 
+		</div>
+		<!-- end .main-content-->
+
+
+
+
+
+						<section class="big_bl_txt_sec">
+						<a class="img" href="/blog/' . $news['news_slug'] . '">
+							<img style="max-width: 100%" src="/img/news/' . $news['news_id'] . '-' . $news['news_preview'] . '" alt="' . $news['news_title'] . '" title="' . $news['news_title'] . '" width="570" height="300">
+						</a>
+						<!-- end .img -->
+						<div class="big_bl_txt_r">
+							<a href="/blog/' . $news['news_slug'] . '">
+								<div class="h4" style="font-size:190%;font-weight:550">' . $news['news_title'] . '</div>
+								<!-- end .h4 -->
+								<div class="txt" style="font-size:140%">' .
+						truncate(strip_tags($news['news_text']), 300) . '
+								</div>
+								<!-- end .txt -->
+							</a>
+							<div class="abc"><time class="time" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+						</div>
+						<!-- end .big_bl_txt_r -->
+					</section>';
+
+					$news_block[1] = array_slice($news_table, 1, 6);
+
+					echo '<section class="blog_block_hold">';
+					foreach ($news_block[1] as $news) {
+						echo '<div class="blog_block">
+                            <a href="/blog/' . $news['news_slug'] . '">
+                                <div class="titl">
+                                    ' . $news['news_title'] . '
+                                </div>
+                                <!-- end .titl -->
+                                <!--<div class="txt">' .
+							truncate(strip_tags($news['news_text']), 300) . '
+                                </div>-->
+                                <!-- end .txt -->
+                                <div class="img"><img src="/img/news/' . $news['news_id'] . '-' . $news['news_preview'] . '" alt="' . $news['news_title'] . '" width="350" height="210"  title="' . $news['news_title'] . '">
+                                </div>
+                            </a>
+                            <div class="abc"><time class="time" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+                        </div>
+                        <!-- end .blog_block -->';
+					}
+					echo '</section>';
+
+					$news_block[2] = array_slice($news_table, 7, 2);
+					$news_block[3] = array_slice($news_table, 9, 3);
+
+					echo '<section class="blog_block_hold2_sec">
+                        <div class="blog_block_hold2">';
+
+					foreach ($news_block[2] as $news) {
+						echo '
+                            <a class="b_blk" href="/blog/' . $news['news_slug'] . '">
+                                <div class="b_blk_txt_hold">
+                                    <div class="b_blk_txt">
+                                        ' . $news['news_title'] . '
+                                    </div>
+                                    <!-- end .b_blk_txt -->
+                                    <div class="abc"><time class="time1" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+                                </div>
+                                <!-- end .b_blk_txt_hold -->
+                                <div class="img">
+                                    <img src="/img/news/' . $news['news_id'] . '-' . $news['news_preview'] . '" alt="' . $news['news_title'] . '" title="' . $news['news_title'] . '" width="350" height="440">
+                                </div>
+                                <!-- end .img -->
+                            </a>
+                            <!-- end .b_blk -->
+							';
+					}
+
+					echo '<div class="b_blk b_blk_last">
+                                <ul>';
+
+					foreach ($news_block['3']  as $news) {
+						echo '<li>
+                                        <a class="b_blk_txt2" href="/blog/' . $news['news_slug'] . '">' . $news['news_title'] . '</a>
+                                        <div class="abc"><time class="time2" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+                                    </li>';
+					}
+					echo '</ul>
+                            </div>';
+					echo '</div>
+                        <!-- end .blog_block_hold2 -->
+                    </section>';
+
+					$news_block[4] = array_slice($news_table, 12, 3);
+					echo '<section class="blog_block_hold">';
+					foreach ($news_block[4] as $news) {
+						echo '<div class="blog_block">
+                            <a href="/blog/' . $news['news_slug'] . '"  title="' . $news['news_title'] . '"  alt="' . $news['news_title'] . '">
+                                <div class="titl">
+                                    ' . $news['news_title'] . '
+                                </div>
+                                <!-- end .titl -->
+                                <!--<div class="txt">
+									' . truncate(strip_tags($news['news_text']), 300) . '
+                                </div>-->
+                                <!-- end .txt -->
+                            <div class="abc"><time class="time" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+
+                                <div class="img"><img src="/img/news/' . $news['news_id'] . '-' . $news['news_preview'] . '" alt="' . $news['news_title'] . '"  title="' . $news['news_title'] . '" width="350" height="210">
+                                </div>
+                            </a>
+                        </div>
+                        <!-- end .blog_block -->';
+					}
+
+					$news_block[5] = array_slice($news_table, 15);
+					foreach ($news_block[5] as $news) {
+						echo '<div class="blog_block hidden">
+                            <a href="/blog/' . $news['news_slug'] . '">
+                                <div class="titl">
+                                    ' . $news['news_title'] . '
+                                </div>
+                                <!-- end .titl -->
+                                <!--<div class="txt">
+									' . truncate(strip_tags($news['news_text']), 300) . '
+                                </div>-->
+                                <!-- end .txt -->
+                                <div class="img"><img src="/img/news/' . $news['news_id'] . '-' . $news['news_preview'] . '" alt="' . $news['news_title'] . '"  title="' . $news['news_title'] . '" width="350" height="210">
+                                </div>
+                            </a>
+                            <div class="abc"><time class="time" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>
+							</div>
+                        <!-- end .blog_block -->';
+					}
+
+
+					echo '</section>';
+
+					echo '<div class="btn_hold">
+                        <a class="btn btn_mid2 btn_blue2 show_all" href="#">Показать еще</a>
+                    </div>';
+
+					echo "
+						</div>
+					</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+						";
+				} else {
+				?>
+
+				<div class="content-section article-section">
+					<nav class='breadcrumbs'>
+						<ul>
+							<li><a href="/index2.php">Главная</a></li>
+							<li><a href="/blog/">Блог</a></li>
+						</ul>
+					</nav>
+
+	
+					<article class="article">
+									<?php
+
+									echo "<h1 style='font-weight: 250'>$news[news_title]</h1>";
+									if (!$alreadyInserted) {
+										$img = "<figure class='article-image'><span itemprop='image' itemscope itemtype='https://schema.org/ImageObject'><img itemprop='url contentUrl' id='blah' src='/img/news/{$news['news_id']}-{$news['news_preview']}' alt='$news[news_title]' title='$news[news_title]'></span></figure>";
+										$alreadyInserted = true;
+									}
+									$test = explode("</p>", $news['news_text']);
+									$num = floor(count($test) / 2);
+									$test[$num] = $img . $test[$num];
+									$news['news_text'] = implode("</p>", $test);
+
+									// echo $img;
+
+
+									echo $news['news_text'];
+									echo '<br/><br/><hr><br/><div class="data"><time class="article_time" datetime="' . $news['news_date'] . '">' . date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])) . '</time></div>';
+									?>
+
+
+							<script>
+								const images = document.querySelectorAll('img');
+
+
+								images.forEach(img => {
+
+									if (img.id === 'blah') {
+
+										if (!img.hasAttribute('itemprop')) {
+
+											img.remove();
+										}
+									}
+								});
+							</script>
+							<!-- end .main_content -->
+							<?php if ($adjacent_news) {
+							?>
+
+
+
+										<ul>
+											<?php
+											foreach ($adjacent_news as $news) {
+											?>
+												<li>
+													<a href="/blog/<?php echo $news['news_slug']; ?>"><?php echo $news['news_title']; ?></a>
+													<time class="art_sm_nav_time" datetime="<?php echo $news['news_date']; ?>"><?php echo date("d " . $months[date('n')] . " Y", strtotime($news['news_date'])); ?></time>
+												</li>
+											<?php
+											}
+											?>
+										</ul>
+
+
+
+							<?php
+							}
+							?>
+
+
+					</article>
+					<!-- end .article_sec -->
+				</div>
+				<!-- end .content-section--> 
+
+
+		<div class="main-content">
+				<div class="content-section bg-beige hero-section">
+						<h2 class="h2 mob-center">Блог о эффективной и экологичной упаковке</h2>
+						<div class="wrap-slider blog-slider">
+								<div class="swiper">
+										<div class="swiper-wrapper">
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b6.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b7.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Переход от пластиковой упаковки к бумажной</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b8.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b9.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Переход от пластиковой упаковки к бумажной</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b1.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b2.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Переход от пластиковой упаковки к бумажной</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b3.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b4.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Переход от пластиковой упаковки к бумажной</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide-->
+												<div class="swiper-slide"> <a class="blog-card">
+														<div class="image"><img class="to-scale" src="/img/temp/b5.png" alt=""/></div>
+														<div class="text">
+																<div class="name">Как добиться успеха в удержании и лояльности клиентов</div>
+																<div class="descr">Переход с пластика на бумагу может быть сложным. Наш шестиэтапный процесс и индивидуальные рекомендации помогут </div>
+														</div>
+														</a><!-- end .blog-card--> 
+												</div>
+												<!-- end .swiper-slide--> 
+										</div>
+										<!-- end .swiper-wrapper--> 
+								</div>
+								<!-- end .swiper-->
+								<div class="btn btn-stroke-grey slider-arrow prev swiper-button-disabled">
+										<svg width="20" height="20">
+												<use xlink:href="/img/sprite.svg#chevron-left"></use>
+										</svg>
+								</div>
+								<div class="btn btn-stroke-grey slider-arrow next">
+										<svg width="20" height="20">
+												<use xlink:href="/img/sprite.svg#chevron-right"></use>
+										</svg>
+								</div>
+						</div>
+						<!-- end .wrap-slider-->
+						<div class="link-more"><a class="btn btn-stroke-dark" href="/blog/"><span>Узнать больше</span></a></div><br clear="all"/><br/>
+				</div>
+				<!-- end .content-section-->
+
+		</div>
+		<!-- end .main-content-->
+
+
+				<?php
+				}
+				
+				?>
+
+
+<?php include ('../templates/new/footer.php'); ?>
+</div>
+<!-- end .mainwrap--> 
+<script src='../js/jquery-3.7.1.min.js'></script> 
+<script src='../js/jquery.inputmask.min.js'></script>
+<script src='../js/main.js'></script>
+
+<link href="../css/swiper-bundle.min.css" rel="stylesheet" type="text/css">
+<script src="../js/swiper-bundle.min.js"></script> 
+<script src="../js/categories-slider.js"></script> 
+<script src="../js/industries-slider.js"></script> 
+<script src="../js/clients-logos.js"></script> 
+<script src="../js/catalog-slider.js"></script> 
+<script src="../js/blog-slider.js"></script> 
+<script src="../js/faq-section.js"></script>
+
+</body>
+</html>
+

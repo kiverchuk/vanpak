@@ -1,0 +1,1 @@
+<html><head><meta http-equiv="refresh" content="0; url=https://dev.vanpak.ru/products/manual_tape_dispensers/Curby"></head></html>

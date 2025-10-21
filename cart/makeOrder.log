@@ -1,0 +1,29 @@
+
+{"coupon_code":"","coupon_amount_type":"","coupon_amount":"","userIP":"37.143.19.34","userType":"2","userName":"\u0414\u0435\u043d\u0438\u0441","userEmail":"dk@eicom.ru","userPhone":"+7 (343) 434-34-34","deliveryCity":"\u0433 \u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433","deliveryCityPostalCode":"","cityCode":"137","deliveryType":"1","comment":"","products":[{"prices":"{\"1\":\"275\",\"50\":\"250\"}","articul":"ONE42010HC","weight":"0,4","title":"\u0421\u043e\u0442\u043e\u0432\u0430\u044f \u043a\u0440\u0430\u0444\u0442 \u0431\u0443\u043c\u0430\u0433\u0430 \u0448\u0438\u0440\u0438\u043d\u043e\u0439 42 \u0441\u043c \u0434\u043b\u0438\u043d\u0430 10 \u043c ","link":"products\/honeycomb_paper\/ONE42010HC","linkImg":"product\/honeycomb_paper\/21-10-1.jpg","max":"1000","qty":"4","priceForOne":"275","sum":"1375"}],"userCompany":"\u041e\u041e\u041e \"\u042d\u0418\u041a\" 7816406449 (\u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433)","userCompanyInn":"7816406449","userCompanyName":"\u041e\u041e\u041e \"\u042d\u0418\u041a\"","deliveryPickupPointCode":"SPB61","deliveryPickupPointMsg":"\u0414\u0432\u0438\u0433\u0430\u044f\u0441\u044c \u043e\u0442 \u043c\u0435\u0442\u0440\u043e \u043f\u043e \u041f\u0440\u0438\u0431\u0440\u0435\u0436\u043d\u043e\u0439, \u043f\u043e\u0432\u0435\u0440\u043d\u0443\u0442\u044c \u043d\u0430 \u043f\u0435\u0440\u0432\u043e\u043c \u043f\u0435\u0440\u0435\u043a\u0440\u0435\u0441\u0442\u043a\u0435 \u043d\u0430\u043f\u0440\u0430\u0432\u043e \u043d\u0430 \u041a\u0430\u0440\u0430\u0432\u0430\u0435\u0432\u0441\u043a\u0443\u044e. \u0412\u044b\u0441\u043e\u043a\u0438\u0439 \u0431\u0435\u0436\u0435\u0432\u043e-\u043a\u0440\u0430\u0441\u043d\u044b\u0439 \u043a\u0438\u0440\u043f\u0438\u0447\u043d\u044b\u0439 \u0434\u043e\u043c, \u0432\u0445\u043e\u0434 \u0441 \u0443\u043b\u0438\u0446\u044b \u043f\u043e \u0446\u0435\u043d\u0442\u0440\u0443","deliveryPickupPointName":"SPB61, \u0421\u0430\u043d\u043a\u0442-\u041f\u0435\u0442\u0435\u0440\u0431\u0443\u0440\u0433, \u0443\u043b. \u041a\u0430\u0440\u0430\u0432\u0430\u0435\u0432\u0441\u043a\u0430\u044f","deliveryAddressStreet":"\u0443\u043b. \u041a\u0430\u0440\u0430\u0432\u0430\u0435\u0432\u0441\u043a\u0430\u044f","deliveryAddressHouse":"28\u043a1","sumDelivery":"175","sumProducts":"1375","sumTotal":"1550","weightTotal":"1.60 \u043a\u0433"}
+INSERT INTO `orders` SET
+			name = 'Денис', 
+			name2 = '', 
+			phone = '+7 (343) 434-34-34', 
+			phone2 = '', 
+			email = 'dk@eicom.ru', 
+			`text` = '', 
+			ip = '37.143.19.34', 
+			userType = 2,
+			deliveryType = 1,
+			userCompayInn = '7816406449',
+			userCompayName = 'ООО \"ЭИК\"',
+			deliveryCity = 'г Санкт-Петербург',
+			deliveryCityPostalCode = '',
+			deliveryPickupPointCode = 'SPB61',
+			deliveryAddressStreet = 'ул. Караваевская',
+			deliveryAddressHouse = '28к1',
+			deliveryAddressRoom = '',
+			sumTotal = 1550,
+			sumDelivery = 175,
+			sumProducts = 1375,
+			coupon_code = '',
+			coupon_amount = '',
+			coupon_amount_type = ''
+
+  2025-10-03 11:52:50 https://crm.eicom.ru/api_vanpak/company/invoice.add.php?key=d4fdf6e3-52ef-4017-a33f-bc56f6afca26&id=VP41401
+{"status":"ok","message":"VP41401 has been added as 98605"}

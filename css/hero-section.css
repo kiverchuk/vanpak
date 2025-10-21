@@ -1,0 +1,24 @@
+@charset "UTF-8";
+.hero-section {
+		padding-top: 50px;
+		padding-bottom: 0;
+		--side: var(--side-padding50);
+		--vert: 50px;
+}
+.hero-section .h2 {
+		font-size: clamp(20px, 1.875rem, 30px);
+}
+@media only screen and (max-width: 639px) {
+		.hero-section .hide-mobile {
+				display: none;
+		}
+}
+@media only screen and (min-width: 1180px) {
+		.hero-section {
+				padding-top: 64px;
+				--vert: 60px;
+		}
+		.hero-section .h2 {
+				margin-bottom: 40px;
+		}
+}

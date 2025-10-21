@@ -1,0 +1,187 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+<title>Наши кейсы  | В каких отраслях используется крафт лента для упаковки заказов</title>
+<script type="application/ld+json">
+ { "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "Ванпак",
+ "legalName" : "Ванпак OOO",
+ "url": "https://vanpak.ru/",
+ "logo": "https://vanpak.ru/img/logo.png",
+ "foundingDate": "2009",
+ "founders": [
+ {
+ "@type": "Person",
+ "name": "Имя Директора"
+ },
+ {
+ "@type": "Person",
+ "name": "Имя Директора еще одного"
+ } ],
+ "address": {
+ "@type": "PostalAddress",
+ "streetAddress": "Ланское шоссе д. 14/1",
+ "addressRegion": "Санкт-Петербург",
+ "postalCode": "почтовый индекс",
+ "addressCountry": "Россия"
+ },
+ "contactPoint": {
+ "@type": "ContactPoint",
+ "contactType": "Наши контакты",
+ "telephone": "[88003331182]",
+ "email": "info@vanpak.ru"
+ },
+ "sameAs": [
+ "http://www.facebook.com/linkToPage",
+ "http://www.twitter.com/linkToPage",
+ "http://pinterest.com/linkToPage/",
+ "http://www.linkedin.com/company/linkToPage",
+ "https://plus.google.com/linkToPage"
+ ]}
+</script>
+<!--social start-->
+
+<!--Google-->
+<meta itemprop="name" content="Ванпак имя страницы"/>
+<meta itemprop="description" content="Описание страницы"/>
+<meta itemprop="image" content="img/logo.png"/>
+<!--Twitter-->
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Ванпак имя страницы">
+<meta name="twitter:description" content="Описание страницы"/>
+<meta name="twitter:image:src" content="img/logo.png"/>
+<!--Facebook-->
+<meta property="og:site_name" name="og:site_name" content="Ванпак имя страницы"/>
+<meta property="og:description" name="og:description" content="Описание страницы"/>
+<meta property="og:image" name="og:image" content="img/logo.png"/>
+<meta property="og:title" name="og:title" content="Ванпак имя страницы"/>
+<meta property="og:type" name="og:type" content="website"/>
+<meta property="og:url" name="og:url" content="PLACE_SITE_URL_HERE"/>
+
+<!--social end-->
+<link href="../css/style-old.css" rel="stylesheet" type="text/css">
+<link href="../css/tablet.css" rel="stylesheet" type="text/css">
+<link href="..//tablet-small.css" rel="stylesheet" type="text/css">
+<link href="../css/mobile.css" rel="stylesheet" type="text/css">
+
+<link rel="apple-touch-icon" sizes="180x180" href="../faicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../faicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../faicon/favicon-16x16.png">
+<link rel="manifest" href="../faicon/site.webmanifest">
+<link rel="mask-icon" href="../faicon/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="../faicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#972b70">
+<meta name="msapplication-TileImage" content="../faicon/mstile-144x144.png">
+<meta name="msapplication-config" content="../faicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+
+</head>
+<body>
+<div class="mainwrap">
+		<main class="content"> 
+				<div class="content-section directions">
+						<div class="top-title" style="background-image: url(/img/images/warehouse.jpg)">
+								<div class="container">
+										<div class="max">
+												<h2>В каких отраслях используется наша крафт лента для упаковки заказов</h2>
+										</div>
+										<!-- end .max--> 
+								</div>
+								<!-- end .container--> 
+						</div>
+						<!-- end .top-title-->
+
+
+				<div class="content-section content-section-cells use-cases" style="margin-top:-40px">
+						<div class="container">
+								<div class="top-head">
+												<h1 style="font-size:42px;font-weight:100">Наши кейсы</h1>
+								</div>
+								<!-- end .top-head-->
+								</div>
+								</div>
+
+
+						<div class="container" style="margin-top:-100px"> 
+								<ul>
+										<li> <a class="direction" href="/cases/auto-parts/">
+												<div class="photo"><img src="/img/directions/auto.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Автозапчасти</h3>
+												Транспортировка автомобильных запчастей и промышленных деталей может быть сложной задачей из-за больших, тяжелых и громоздких форм и размеров.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/e-commerce/">
+												<div class="photo"><img src="/img/directions/b2b.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Электронная коммерция B2B</h3>
+												Ваш бизнес в сфере электронной коммерции B2B постоянно оценивается по скорости доставки и качеству продукции по прибытии.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/health-and-beauty/">
+												<div class="photo"><img src="/img/directions/health.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Здоровье и&nbsp;красота</h3>
+												Ваши клиенты все чаще покупают косметику и товары для красоты через Интернет.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/electronics-and-computers/">
+												<div class="photo"><img src="/img/directions/electronics.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Электроника и&nbsp;компьютеры</h3>
+												Безопасность упаковки приоритетна для электронной коммерции и транспортировки бытовой электроники.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/household-goods/">
+												<div class="photo"><img src="/img/directions/house.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Товары для дома</h3>
+												Клиенты все чаще покупают мебель и другие громоздкие или хрупкие предметы домашнего обихода через Интернет.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/jewelry/">
+												<div class="photo"><img src="/img/directions/jewerly.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Ювелирные украшения</h3>
+												Ваши покупатели с нетерпением ждут получения ювелирных изделий, которые они заказали через Интернет.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/luxury-goods/">
+												<div class="photo"><img src="/img/directions/luxuries.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Предметы роскоши</h3>
+												Покупателям нужна гарантия упаковки, если они покупают элитные товары в Интернете. Один из способов укрепить уверенность — использовать нашу ленту.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+										<li> <a class="direction" href="/cases/sporting-goods/">
+												<div class="photo"><img src="/img/directions/sport.jpg" alt=""/></div>
+												<!-- end .photo-->
+												<h3>Спортивные товары</h3>
+												Отправляйте профессиональные спортивные товары с защитой от повреждений каждому покупателю.
+												<div class="link-more">Узнать больше</div>
+												</a><!-- end .direction--> 
+										</li>
+								</ul>
+						</div>
+						<!-- end .container--> 
+				</div>
+				<!-- end .content-section-->
+		</main>
+		<!-- end .content-->
+		<header class="header">
+<?php include "../templates/top-txt-baner.php"; ?>
+<?php include "../templates/head-main.php"; ?>
+<?php include "../templates/head-menu.php"; ?>
+		</header>
+		<!-- end .header-->
+<?php include ('../templates/footer.php'); ?>
